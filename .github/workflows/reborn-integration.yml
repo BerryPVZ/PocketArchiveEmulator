@@ -1,0 +1,52 @@
+name: ARMpple Reborn integration
+on:
+  pull_request:
+    paths:
+      - 'ci/core_ci.py'
+      - '.github/workflows/reborn-integration.yml'
+      - 'cosma/engines/reborn/**'
+      - 'cosma/engines/rebornexp/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [reborn, rebornexp]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: |
+          rustup toolchain install 1.99.1 --profile minimal
+          rustup default 1.99.1
+          rustup target add aarch64-linux-android
+          cargo install cargo-ndk --version 4.1.2 --locked
+          python3 -m pip install cmake==3.31.6
+          sudo apt-get update
+          sudo apt-get install -y libsdl2-dev libopenal-dev libatomic1
+          sdkmanager 'ndk;25.2.9519653'
+      - name: Tests and Android core
+        run: python3 ci/core_ci.py '${{ matrix.engine }}' android
+      - uses: actions/upload-artifact@v4
+        with:
+          name: armpple-${{ matrix.engine }}
+          path: artifact/*.so
+          if-no-files-found: error
+  testapp:
+    runs-on: macos-15-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [reborn, rebornexp]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: |
+          rustup toolchain install 1.99.1 --profile minimal
+          rustup default 1.99.1
+          python3 -m pip install --break-system-packages cmake==3.31.6
+      - name: Full suite including TestApp
+        run: python3 ci/core_ci.py '${{ matrix.engine }}' testapp
