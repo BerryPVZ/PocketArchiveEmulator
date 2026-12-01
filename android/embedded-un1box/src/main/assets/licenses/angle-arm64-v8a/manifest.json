@@ -1,0 +1,26 @@
+{
+  "abi": "arm64-v8a",
+  "files": [
+    {
+      "path": "AUTHORS",
+      "sha256": "45980d856c5716b6fa37f27937b280e8d99217062061a1edc854607553b48799"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "bf4da21bd20bcfb5b60b7ecc67fa864a79be049e21d6178076887f178dd6c71a"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "sha256": "9574e7a6d06a1c55dbcffb0c2868a833aa7612497863a0e6846a1ea5762e57a0"
+    }
+  ],
+  "libraries": {
+    "libEGL_lighttouch_angle.so": "350468ce5c234e0b9f68cd3dff7a198774173a8719ae809588a56377213915fb",
+    "libGLESv1_CM_lighttouch_angle.so": "7dbb7c029c68c574fe50241acb952e3bef58745c16e98eaf4a15a773eefe7f69",
+    "libGLESv2_lighttouch_angle.so": "921b5189f9aab620cf74fefd2afa7622fd2517cdabd1e84e277eedcd1acb8ded"
+  },
+  "license_compatibility": "BSD-3-Clause",
+  "schema": 1,
+  "source_reference": "https://chromium.googlesource.com/angle/angle",
+  "source_revision": "4a5ccd7b61e6ea3bf8bb1c486ac5f92ee7bf4f67"
+}

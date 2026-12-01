@@ -1,0 +1,9 @@
+{
+  "repository": "KlugKlugTG/Un1box",
+  "commit": "9cafab8c5c656b5f55e3b02500f54bdb2d405713",
+  "apk_sha256": "2d0f3206c435ecbda2ab0390cc8a90ed496ceacede343b13f7e1ec8bc22ae316",
+  "embedded": true,
+  "native_application_commit": "4f51981a0aa0fdd3bdffb1fac387c3b1f65bb0e1",
+  "native_engine_commit": "f3ffaa1d23d33a2dbc9bb976a0f6805889ede92e",
+  "documentation_only_difference": true
+}

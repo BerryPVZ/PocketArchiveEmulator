@@ -1,0 +1,785 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 2a38bedb..ede59ce5 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -15,6 +15,16 @@ Changes are categorised as follows:
+ 
+ ## NEXT
+ 
++- Embedded ARMpple 2.5.1: interpolate legacy UIView frame, opacity and transform
++  animations; deliver scroll-animation completion and correct drag callbacks.
++  Hit testing rejects children outside their parent's bounds.
++- Release UIImageView animation registrations, drain main-loop autorelease
++  objects every iteration and balance replaced CAAnimation values. These address
++  memory growth; Food Fight's boss crash is not yet verified on an Android device.
++- Potato Story uses iOS 9 landscape screen coordinates consistently for drawable
++  bounds, renderbuffer allocation, presentation and touch input, without the old
++  forced viewport swaps and second touch rotation.
++
+ - Pin Rust/Cargo to 1.97.1: Cargo 1.100 removed the old artifact layout that
+   the bundled SDL2 build script needs when copying Android shared libraries.
+   Android CI logs the compiler version and separates its toolchain caches.
+diff --git a/README.md b/README.md
+index 175e0d4e..730710a2 100644
+--- a/README.md
++++ b/README.md
+@@ -9,6 +9,10 @@ AppleJuiceHLE is a high-level emulator for early iPhone OS apps. It reimplements
+ 
+ The repository does not distribute commercial apps or iOS firmware. Put an app bundle (`.app`) or IPA (`.ipa`) that you are entitled to use in `touchHLE_apps/`; it will appear in the app picker.
+ 
++Embedded ARMpple 2.5.1 adds legacy UIView property animation, scroll callback and
++animation lifetime fixes, plus a consistent landscape profile for Potato Story.
++These changes have unit coverage; Android gameplay verification remains pending.
++
+ ## Platforms and features
+ 
+ - Release builds for Android, Windows, and Linux.
+diff --git a/src/frameworks/core_animation/ca_animation.rs b/src/frameworks/core_animation/ca_animation.rs
+index def26d5f..ae3ae018 100644
+--- a/src/frameworks/core_animation/ca_animation.rs
++++ b/src/frameworks/core_animation/ca_animation.rs
+@@ -292,8 +292,12 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ - (())setDelegate:(id)delegate { // CAAnimationDelegate*
+     log_dbg!("[(CAAnimation*){:?} setDelegate:{:?}]", this, delegate);
+-    env.objc.borrow_mut::<CAAnimationHostObject>(this).delegate = delegate;
+     retain(env, delegate);
++    let old = std::mem::replace(
++        &mut env.objc.borrow_mut::<CAAnimationHostObject>(this).delegate,
++        delegate,
++    );
++    release(env, old);
+ }
+ - (id)delegate {
+     env.objc.borrow::<CAAnimationHostObject>(this).delegate
+@@ -301,8 +305,12 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ - (())setTimingFunction:(id)timingFunction { // CAMediaTimingFunction*
+     log_dbg!("[(CAAnimation*){:?} setTimingFunction:{:?}]", this, timingFunction);
+-    env.objc.borrow_mut::<CAAnimationHostObject>(this).timing_function = timingFunction;
+     retain(env, timingFunction);
++    let old = std::mem::replace(
++        &mut env.objc.borrow_mut::<CAAnimationHostObject>(this).timing_function,
++        timingFunction,
++    );
++    release(env, old);
+ }
+ - (id)timingFunction {
+     env.objc.borrow::<CAAnimationHostObject>(this).timing_function
+@@ -397,7 +405,11 @@ pub const CLASSES: ClassExports = objc_classes! {
+ - (())setKeyPath:(id)path { // NSString*
+     log_dbg!("[(CAPropertyAnimation*){:?} setKeyPath:{:?} ({:?})]", this, path, to_rust_string(env, path));
+     let path_copy: id = msg![env; path copy];
+-    env.objc.borrow_mut::<CAPropertyAnimationHostObject>(this).key_path = path_copy;
++    let old = std::mem::replace(
++        &mut env.objc.borrow_mut::<CAPropertyAnimationHostObject>(this).key_path,
++        path_copy,
++    );
++    release(env, old);
+ }
+ - (id)keyPath {
+     env.objc.borrow::<CAPropertyAnimationHostObject>(this).key_path
+@@ -424,8 +436,12 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ - (())setFromValue:(id)value {
+     log_dbg!("[(CABasicAnimation*){:?} setFromValue:{:?}]", this, value);
+-    env.objc.borrow_mut::<CABasicAnimationHostObject>(this).from_value = value;
+     retain(env, value);
++    let old = std::mem::replace(
++        &mut env.objc.borrow_mut::<CABasicAnimationHostObject>(this).from_value,
++        value,
++    );
++    release(env, old);
+ }
+ - (id)fromValue {
+     env.objc.borrow::<CABasicAnimationHostObject>(this).from_value
+@@ -433,8 +449,12 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ - (())setToValue:(id)value {
+     log_dbg!("[(CABasicAnimation*){:?} setToValue:{:?}]", this, value);
+-    env.objc.borrow_mut::<CABasicAnimationHostObject>(this).to_value = value;
+     retain(env, value);
++    let old = std::mem::replace(
++        &mut env.objc.borrow_mut::<CABasicAnimationHostObject>(this).to_value,
++        value,
++    );
++    release(env, old);
+ }
+ - (id)toValue {
+     env.objc.borrow::<CABasicAnimationHostObject>(this).to_value
+@@ -442,21 +462,26 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ - (())setByValue:(id)value {
+     log_dbg!("[(CABasicAnimation*){:?} setByValue:{:?}]", this, value);
+-    env.objc.borrow_mut::<CABasicAnimationHostObject>(this).by_value = value;
+     retain(env, value);
++    let old = std::mem::replace(
++        &mut env.objc.borrow_mut::<CABasicAnimationHostObject>(this).by_value,
++        value,
++    );
++    release(env, old);
+ }
+ - (id)byValue {
+     env.objc.borrow::<CABasicAnimationHostObject>(this).by_value
+ }
+ 
+ - (())dealloc {
+-    let &CABasicAnimationHostObject { from_value, to_value, .. } = env.objc.borrow(this);
++    let &CABasicAnimationHostObject { from_value, to_value, by_value, .. } = env.objc.borrow(this);
+     if from_value != nil {
+         release(env, from_value);
+     }
+     if to_value != nil {
+         release(env, to_value);
+     }
++    release(env, by_value);
+ 
+     msg_super![env; this dealloc]
+ }
+diff --git a/src/frameworks/core_animation/ca_layer.rs b/src/frameworks/core_animation/ca_layer.rs
+index a73bac12..a7d454a6 100644
+--- a/src/frameworks/core_animation/ca_layer.rs
++++ b/src/frameworks/core_animation/ca_layer.rs
+@@ -879,10 +879,19 @@ pub const CLASSES: ClassExports = objc_classes! {
+ - (())setBounds:(CGRect)bounds {
+     let host_object = env.objc.borrow_mut::<CALayerHostObject>(this);
+     let old_bounds = std::mem::replace(&mut host_object.bounds, bounds);
+-    if host_object.use_implicit_animations && old_bounds != bounds {
++    let view_animation = crate::frameworks::uikit::ui_view::records_layer_animation(env);
++    if (env.objc.borrow::<CALayerHostObject>(this).use_implicit_animations || view_animation)
++        && old_bounds != bounds
++    {
+         let old_bounds: id = msg_class![env; NSValue valueWithCGRect:old_bounds];
+         let bounds: id = msg_class![env; NSValue valueWithCGRect:bounds];
+-        add_default_implied_basic_animation(env, this, "bounds", old_bounds, bounds);
++        if view_animation {
++            crate::frameworks::uikit::ui_view::record_layer_animation(
++                env, this, "bounds", old_bounds, bounds,
++            );
++        } else {
++            add_default_implied_basic_animation(env, this, "bounds", old_bounds, bounds);
++        }
+     }
+     if env.objc.borrow::<CALayerHostObject>(this).needs_display_on_bounds_change {
+         () = msg![env; this setNeedsDisplay];
+@@ -893,10 +902,19 @@ pub const CLASSES: ClassExports = objc_classes! {
+ - (())setPosition:(CGPoint)position {
+     let host_object = env.objc.borrow_mut::<CALayerHostObject>(this);
+     let old_position = std::mem::replace(&mut host_object.position, position);
+-    if host_object.use_implicit_animations && old_position != position {
++    let view_animation = crate::frameworks::uikit::ui_view::records_layer_animation(env);
++    if (env.objc.borrow::<CALayerHostObject>(this).use_implicit_animations || view_animation)
++        && old_position != position
++    {
+         let old_position: id = msg_class![env; NSValue valueWithCGPoint:old_position];
+         let position: id = msg_class![env; NSValue valueWithCGPoint:position];
+-        add_default_implied_basic_animation(env, this, "position", old_position, position);
++        if view_animation {
++            crate::frameworks::uikit::ui_view::record_layer_animation(
++                env, this, "position", old_position, position,
++            );
++        } else {
++            add_default_implied_basic_animation(env, this, "position", old_position, position);
++        }
+     }
+ }
+ 
+@@ -927,10 +945,17 @@ pub const CLASSES: ClassExports = objc_classes! {
+ - (CGAffineTransform)affineTransform { env.objc.borrow::<CALayerHostObject>(this).affine_transform }
+ - (())setAffineTransform:(CGAffineTransform)affine_transform {
+     let host_obj = env.objc.borrow_mut::<CALayerHostObject>(this);
++    let old_transform = host_obj.transform_3d;
+     host_obj.affine_transform = affine_transform;
+     // Keep transform_3d in sync so a subsequent -transform read returns
+     // the equivalent CATransform3D, matching iOS behaviour.
+     host_obj.transform_3d = affine_transform_to_catransform3d(affine_transform);
++    let new_transform = host_obj.transform_3d;
++    if crate::frameworks::uikit::ui_view::records_layer_animation(env) {
++        let from: id = msg_class![env; NSValue valueWithCATransform3D:old_transform];
++        let to: id = msg_class![env; NSValue valueWithCATransform3D:new_transform];
++        crate::frameworks::uikit::ui_view::record_layer_animation(env, this, "transform", from, to);
++    }
+ }
+ 
+ // `-[CALayer transform]` is a CATransform3D (4x4 matrix). touchHLE's
+@@ -1043,10 +1068,19 @@ pub const CLASSES: ClassExports = objc_classes! {
+ - (())setOpacity:(f32)opacity {
+     let host_object = env.objc.borrow_mut::<CALayerHostObject>(this);
+     let old_opacity = std::mem::replace(&mut host_object.opacity, opacity);
+-    if host_object.use_implicit_animations && old_opacity != opacity {
++    let view_animation = crate::frameworks::uikit::ui_view::records_layer_animation(env);
++    if (env.objc.borrow::<CALayerHostObject>(this).use_implicit_animations || view_animation)
++        && old_opacity != opacity
++    {
+         let old_opacity: id = msg_class![env; NSNumber numberWithFloat:old_opacity];
+         let opacity: id = msg_class![env; NSNumber numberWithFloat:opacity];
+-        add_default_implied_basic_animation(env, this, "opacity", old_opacity, opacity);
++        if view_animation {
++            crate::frameworks::uikit::ui_view::record_layer_animation(
++                env, this, "opacity", old_opacity, opacity,
++            );
++        } else {
++            add_default_implied_basic_animation(env, this, "opacity", old_opacity, opacity);
++        }
+     }
+ }
+ 
+diff --git a/src/frameworks/foundation/ns_run_loop.rs b/src/frameworks/foundation/ns_run_loop.rs
+index a085a7d9..e0a539c5 100644
+--- a/src/frameworks/foundation/ns_run_loop.rs
++++ b/src/frameworks/foundation/ns_run_loop.rs
+@@ -20,7 +20,7 @@ use crate::frameworks::core_foundation::cf_run_loop::{
+ };
+ use crate::frameworks::{core_animation, media_player, uikit};
+ use crate::objc::{
+-    id, msg, nil, objc_classes, release, retain, Class, ClassExports, HostObject, SEL,
++    id, msg, msg_class, nil, objc_classes, release, retain, Class, ClassExports, HostObject, SEL,
+ };
+ use crate::Environment;
+ use std::time::{Duration, Instant, UNIX_EPOCH};
+@@ -439,6 +439,14 @@ pub fn run_run_loop(
+ 
+     let mut first_iteration = true;
+     loop {
++        // UIKit drains temporary objects on each main-loop pass, rather than
++        // leaving compositor-created arrays/values in the app's startup pool.
++        // https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/MemoryMgmt/Articles/mmAutoreleasePools.html
++        let iteration_pool: id = if is_main_run_loop {
++            msg_class![env; NSAutoreleasePool new]
++        } else {
++            nil
++        };
+         let mut sleep_until = None;
+ 
+         if first_iteration {
+@@ -560,6 +568,9 @@ pub fn run_run_loop(
+             run_loop,
+             crate::frameworks::core_foundation::cf_run_loop::kCFRunLoopBeforeWaiting,
+         );
++        if iteration_pool != nil {
++            () = msg![env; iteration_pool drain];
++        }
+         let limit = Duration::from_millis(1000 / 60);
+         env.sleep(sleep_until.map_or(limit, |i| i.duration_since(Instant::now()).min(limit)));
+         crate::frameworks::core_foundation::cf_run_loop::fire_observers(
+diff --git a/src/frameworks/uikit/ui_touch.rs b/src/frameworks/uikit/ui_touch.rs
+index 5100df56..bcc6d89a 100644
+--- a/src/frameworks/uikit/ui_touch.rs
++++ b/src/frameworks/uikit/ui_touch.rs
+@@ -397,6 +397,12 @@ fn touchhle_should_use_landscape_touch_remap_for_bundle(
+ }
+ 
+ fn touchhle_should_use_landscape_touch_remap(env: &Environment) -> bool {
++    // locationInView: has already converted the point into the interface's
++    // coordinates. A second rotation breaks landscape-native Cocos controls.
++    // https://developer.apple.com/documentation/uikit/uitouch/location(in:)
++    if env.options.landscape_uiscreen_bounds_enabled() && env.options.present_rotate == Some(0) {
++        return false;
++    }
+     touchhle_should_use_landscape_touch_remap_for_bundle(
+         env.bundle.bundle_identifier(),
+         touchhle_manual_landscape_touch_remap_enabled(),
+@@ -415,6 +421,37 @@ fn should_remap_touch_location_for_view(env: &mut Environment, view: id) -> bool
+ mod landscape_touch_remap_tests {
+     use super::{did_start_scroll_drag, touchhle_should_use_landscape_touch_remap_for_bundle};
+     use crate::frameworks::core_graphics::CGPoint;
++    use crate::objc::{msg, msg_class};
++
++    #[test]
++    fn landscape_native_profiles_do_not_rotate_touch_coordinates_twice() {
++        let _guard = crate::environment::ENVIRONMENT_TEST_LOCK.lock().unwrap();
++        let mut env = crate::environment::touch_test_environment();
++        env.options.parse_argument("--landscape-uiscreen-bounds").unwrap();
++        env.options.parse_argument("--present-rotate=0").unwrap();
++        env.options.initial_orientation = crate::window::DeviceOrientation::LandscapeRight;
++        assert!(!super::touchhle_should_use_landscape_touch_remap(&env));
++        let env = &mut env;
++        let pool: super::id = msg_class![env; NSAutoreleasePool new];
++        let screen: super::id = msg_class![env; UIScreen mainScreen];
++        let bounds: super::CGRect = msg![env; screen bounds];
++        let size = bounds.size;
++        assert_eq!(size, crate::frameworks::core_graphics::CGSize { width: 480.0, height: 320.0 });
++        let view: super::id = msg_class![env; UIView alloc];
++        let view: super::id = msg![env; view initWithFrame:bounds];
++        let layer: super::id = msg![env; view layer];
++        let layer_bounds: super::CGRect = msg![env; layer bounds];
++        assert_eq!(layer_bounds, bounds);
++        let touch: super::id = msg_class![env; UITouch new];
++        for point in [CGPoint { x: 0.0, y: 0.0 }, CGPoint { x: 240.0, y: 160.0 },
++            CGPoint { x: 479.0, y: 319.0 }] {
++            super::touch_ivars(env, touch, |v| { v.location = point; v.view = view; });
++            let actual: CGPoint = msg![env; touch locationInView:view];
++            assert_eq!(actual, point);
++        }
++        super::release(env, view);
++        () = msg![env; pool drain];
++    }
+ 
+     #[test]
+     fn scroll_view_takes_over_after_a_six_point_drag() {
+diff --git a/src/frameworks/uikit/ui_view.rs b/src/frameworks/uikit/ui_view.rs
+index 1185a2ca..565b2b98 100644
+--- a/src/frameworks/uikit/ui_view.rs
++++ b/src/frameworks/uikit/ui_view.rs
+@@ -63,6 +63,8 @@ pub(super) struct AnimationBlockState {
+     pub(super) repeat_autoreverses: bool,
+     transition: Option<crate::frameworks::core_animation::view_transition::Pending>,
+     curve: i32,
++    /// Retained layer/animation pairs; first old value and latest new value.
++    property_animations: Vec<(id, &'static str, id)>,
+ }
+ impl Default for AnimationBlockState {
+     fn default() -> AnimationBlockState {
+@@ -79,6 +81,7 @@ impl Default for AnimationBlockState {
+             repeat_autoreverses: false,
+             transition: None,
+             curve: 0,
++            property_animations: Vec::new(),
+         }
+     }
+ }
+@@ -93,6 +96,56 @@ fn block_total_duration(block: &AnimationBlockState) -> f64 {
+     block.delay + cycle * runs
+ }
+ 
++/// UIView changes update the model immediately, but animate presentation values.
++/// https://developer.apple.com/documentation/uikit/uiview/beginanimations(_:context:)
++pub(crate) fn records_layer_animation(env: &Environment) -> bool {
++    let state = &env.framework_state.uikit.ui_view;
++    state.animation_block.in_block && !state.animations_disabled
++}
++
++pub(crate) fn record_layer_animation(
++    env: &mut Environment, layer: id, path: &'static str, from: id, to: id,
++) {
++    let existing = env.framework_state.uikit.ui_view.animation_block.property_animations
++        .iter().find(|(l, p, _)| *l == layer && *p == path).map(|(_, _, a)| *a);
++    if let Some(animation) = existing {
++        () = msg![env; animation setToValue:to];
++        return;
++    }
++    let key = get_static_str(env, path);
++    let animation: id = msg_class![env; CABasicAnimation animationWithKeyPath:key];
++    () = msg![env; animation setFromValue:from];
++    () = msg![env; animation setToValue:to];
++    retain(env, layer);
++    retain(env, animation);
++    env.framework_state.uikit.ui_view.animation_block.property_animations.push((layer, path, animation));
++}
++
++fn finish_property_animations(env: &mut Environment, block: &mut AnimationBlockState, install: bool) {
++    let start = crate::frameworks::core_animation::CACurrentMediaTime(env) + block.delay;
++    let name = get_static_str(env, match block.curve {
++        1 => "easeIn", 2 => "easeOut", 3 => "linear", _ => "easeInEaseOut",
++    });
++    let timing: id = msg_class![env; CAMediaTimingFunction functionWithName:name];
++    for (layer, path, animation) in block.property_animations.drain(..) {
++        if install && block.duration > 0.0 {
++            let duration = block.duration * if block.repeat_autoreverses { 2.0 } else { 1.0 };
++            let repeats = block.repeat_count + 1.0;
++            () = msg![env; animation setDuration:duration];
++            () = msg![env; animation setBeginTime:start];
++            () = msg![env; animation setRepeatCount:repeats];
++            () = msg![env; animation setAutoreverses:(block.repeat_autoreverses)];
++            () = msg![env; animation setTimingFunction:timing];
++            let fill = get_static_str(env, "backwards");
++            () = msg![env; animation setFillMode:fill];
++            let key = from_rust_string(env, format!("UIView.{path}"));
++            () = msg![env; layer addAnimation:animation forKey:key];
++        }
++        release(env, animation);
++        release(env, layer);
++    }
++}
++
+ #[derive(Default)]
+ pub struct State {
+     pub(super) views: Vec<id>,
+@@ -100,6 +153,7 @@ pub struct State {
+     pub ui_image_view: ui_image_view::State,
+     pub ui_window: ui_window::State,
+     pub(super) animation_block: AnimationBlockState,
++    animations_disabled: bool,
+     pub(super) doodle_jump_popup_dismissed: bool,
+ }
+ 
+@@ -515,22 +569,17 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ // MARK: - Class-level animation block API
+ //
+-// touchHLE does not currently animate the visual side of these UIView
+-// animation blocks (positions/opacity/transforms snap immediately to their
+-// final value). However, a correct implementation **must** still call the
+-// configured `setAnimationDidStopSelector:` on the configured
+-// `setAnimationDelegate:` once the would-be animation finishes, otherwise
+-// games that drive their state machine off animation completion callbacks
+-// (very common — e.g. fade-in/fade-out transitions, splash → menu hand-offs)
+-// hang forever waiting for the callback. We therefore record the parameters
+-// of each block and schedule a one-shot NSTimer at `commitAnimations` that
+-// fires the callback after `delay + duration` seconds.
++// Legacy begin/commit blocks install presentation animations on the backing
++// layers while model values change immediately. Completion delegates run once
++// finite blocks finish, since games use them to advance their UI state. The
++// separate iOS 4 block-based APIs below still have limited visual support.
+ 
+ + (())beginAnimations:(id)animationID context:(MutPtr<()>)context {
+-    let block = std::mem::take(&mut env.framework_state.uikit.ui_view.animation_block);
++    let mut block = std::mem::take(&mut env.framework_state.uikit.ui_view.animation_block);
+     // If a previous block was opened but never committed, drop it. This
+     // matches what apps typically expect: starting a new block resets state.
+     if block.in_block {
++        finish_property_animations(env, &mut block, false);
+         log_dbg!(
+             "Warning: nested/uncommitted UIView animation block discarded \
+              (animationID={:?}, delegate={:?})",
+@@ -557,7 +606,7 @@ pub const CLASSES: ClassExports = objc_classes! {
+     if block.in_block { block.duration = duration.max(0.0); }
+ }
+ 
+-+ (())setAnimationDelay:(f32)delay {
+++ (())setAnimationDelay:(f64)delay {
+     let block = &mut env.framework_state.uikit.ui_view.animation_block;
+     if block.in_block { block.delay = (delay as f64).max(0.0); }
+ }
+@@ -586,6 +635,14 @@ pub const CLASSES: ClassExports = objc_classes! {
+     let mut block = std::mem::take(&mut env.framework_state.uikit.ui_view.animation_block);
+     if !block.in_block { return; }
+ 
++    if env.framework_state.uikit.ui_view.animations_disabled {
++        block.duration = 0.0;
++        block.delay = 0.0;
++        block.repeat_count = 0.0;
++    }
++
++    finish_property_animations(env, &mut block, true);
++
+     if let Some(transition) = block.transition.take() {
+      crate::frameworks::core_animation::view_transition::start(
+       env, transition, block.duration, block.delay, block.curve,
+@@ -609,7 +666,7 @@ pub const CLASSES: ClassExports = objc_classes! {
+     // the early-return paths below take care of that.
+     let total_delay = block_total_duration(&block).max(0.0);
+ 
+-    if block.delegate == nil || block.did_stop_selector.is_none() {
++    if block.delegate == nil || block.did_stop_selector.is_none() || !total_delay.is_finite() {
+         if block.delegate != nil { release(env, block.delegate); }
+         if block.animation_id != nil { release(env, block.animation_id); }
+         return;
+@@ -720,7 +777,9 @@ crate::frameworks::core_animation::view_transition::expire(env);
+  if !(count >= 0.0) { return; }
+  env.framework_state.uikit.ui_view.animation_block.repeat_count = count;
+ }
+-+ (())setAnimationsEnabled:(f32)_enabled { }
+++ (())setAnimationsEnabled:(bool)enabled {
++    env.framework_state.uikit.ui_view.animations_disabled = !enabled;
++}
+ + (())setAnimationTransition:(NSInteger)transition forView:(id)view cache:(bool)cache {
+  if !env.framework_state.uikit.ui_view.animation_block.in_block { return; }
+  if let Some(old) = env.framework_state.uikit.ui_view.animation_block.transition.take() {
+@@ -735,7 +794,7 @@ crate::frameworks::core_animation::view_transition::expire(env);
+ }
+ + (())setAnimationStartDate:(id)_date { }
+ + (())setAnimationPosition:(CGPoint)_position { }
+-+ (bool)areAnimationsEnabled { true }
+++ (bool)areAnimationsEnabled { !env.framework_state.uikit.ui_view.animations_disabled }
+ 
+ // MARK: - Block-based animation API (iOS 4+)
+ //
+@@ -2039,7 +2098,11 @@ completion:(MutPtr<()>)completion {
+ }
+ 
+ - (id)hitTest:(CGPoint)point withEvent:(id)event {
++    let hidden: bool = msg![env; this isHidden];
++    let alpha: CGFloat = msg![env; this alpha];
++    let enabled: bool = msg![env; this isUserInteractionEnabled];
+     let is_inside: bool = msg![env; this pointInside:point withEvent:event];
++    if hidden || alpha < 0.01 || !enabled || !is_inside { return nil; }
+     let subviews = env.objc.borrow::<UIViewHostObject>(this).subviews.clone();
+ 
+     for subview in subviews.into_iter().rev() {
+@@ -2311,6 +2374,69 @@ mod autoresize_tests {
+     }
+ }
+ 
++#[cfg(test)]
++mod food_fight_regression_tests {
++    use super::*;
++
++    #[test]
++    fn view_animation_records_first_from_and_last_to_values() {
++        let _lock = crate::environment::ENVIRONMENT_TEST_LOCK.lock().unwrap();
++        let mut environment = crate::environment::touch_test_environment();
++        let env = &mut environment;
++        let pool: id = msg_class![env; NSAutoreleasePool new];
++        let view: id = msg_class![env; UIView new];
++        () = msg_class![env; UIView beginAnimations:nil context:(MutPtr::<()>::null())];
++        () = msg_class![env; UIView setAnimationDuration:0.75f64];
++        () = msg![env; view setAlpha:0.5f32];
++        () = msg![env; view setAlpha:0.25f32];
++        () = msg_class![env; UIView commitAnimations];
++        let layer: id = msg![env; view layer];
++        let key = get_static_str(env, "UIView.opacity");
++        let animation: id = msg![env; layer animationForKey:key];
++        assert_ne!(animation, nil);
++        let from: id = msg![env; animation fromValue];
++        let to: id = msg![env; animation toValue];
++        let from: f32 = msg![env; from floatValue];
++        let to: f32 = msg![env; to floatValue];
++        assert_eq!((from, to), (1.0, 0.25));
++        let duration: f64 = msg![env; animation duration];
++        assert_eq!(duration, 0.75);
++        () = msg![env; view release];
++        () = msg![env; pool drain];
++    }
++
++    #[test]
++    fn hit_testing_rejects_a_child_outside_its_parent_bounds() {
++        // https://developer.apple.com/documentation/uikit/uiview/hittest(_:with:)
++        let _lock = crate::environment::ENVIRONMENT_TEST_LOCK.lock().unwrap();
++        let mut environment = crate::environment::touch_test_environment();
++        let env = &mut environment;
++        let pool: id = msg_class![env; NSAutoreleasePool new];
++        let parent: id = msg_class![env; UIView new];
++        let child: id = msg_class![env; UIView new];
++        let frame = CGRect {
++            origin: CGPoint { x: 0.0, y: 0.0 },
++            size: CGSize { width: 100.0, height: 100.0 },
++        };
++        () = msg![env; parent setFrame:frame];
++        let frame = CGRect { origin: CGPoint { x: 150.0, y: 0.0 }, ..frame };
++        () = msg![env; child setFrame:frame];
++        () = msg![env; parent addSubview:child];
++        let point = CGPoint { x: 160.0, y: 10.0 };
++        let hit: id = msg![env; parent hitTest:point withEvent:nil];
++        assert_eq!(hit, nil);
++        () = msg![env; child release];
++        () = msg![env; parent release];
++        () = msg![env; pool drain];
++    }
++
++    #[test]
++    fn infinite_view_animations_have_no_finite_completion_deadline() {
++        let block = AnimationBlockState { repeat_count: f32::INFINITY, duration: 0.5, ..Default::default() };
++        assert!(!block_total_duration(&block).is_finite());
++    }
++}
++
+ #[cfg(test)]
+ mod berry_autoresizing_tests {
+     fn autoresize_axis(origin: f32, size: f32, old: f32, new: f32, mask: u32) -> (f32, f32) {
+diff --git a/src/frameworks/uikit/ui_view/ui_image_view.rs b/src/frameworks/uikit/ui_view/ui_image_view.rs
+index 410cee7c..49afc87d 100644
+--- a/src/frameworks/uikit/ui_view/ui_image_view.rs
++++ b/src/frameworks/uikit/ui_view/ui_image_view.rs
+@@ -19,7 +19,8 @@ use std::time::Instant;
+ #[derive(Default)]
+ pub struct State {
+     /// `UIImageView*` instances that are currently animating.
+-    /// These are retained while in this list.
++    /// Weak registrations: dealloc removes them. Keeping a permanent retain
++    /// here prevents an animating view (and all its frames) from ever dying.
+     animating_views: Vec<id>,
+ }
+ 
+@@ -69,8 +70,7 @@ pub const CLASSES: ClassExports = objc_classes! {
+ }
+ 
+ - (())dealloc {
+-    // Should never happen while the view is in the animating list (the list
+-    // retains it), but be careful anyway.
++    // Remove the weak animation registration before releasing frame images.
+     let state = &mut env.framework_state.uikit.ui_view.ui_image_view;
+     state.animating_views.retain(|&view| view != this);
+ 
+@@ -186,7 +186,6 @@ pub const CLASSES: ClassExports = objc_classes! {
+     host_obj.animation_start = Some(Instant::now());
+     host_obj.current_frame = None;
+ 
+-    retain(env, this);
+     let state = &mut env.framework_state.uikit.ui_view.ui_image_view;
+     state.animating_views.push(this);
+ 
+@@ -208,7 +207,6 @@ pub const CLASSES: ClassExports = objc_classes! {
+     let image = env.objc.borrow::<UIImageViewHostObject>(this).image;
+     set_layer_contents(env, this, image);
+ 
+-    release(env, this);
+ }
+ 
+ // Chrome for iOS calls control-style methods on UIImageView instances that
+@@ -306,7 +304,39 @@ pub fn update_animations(env: &mut Environment) {
+         .ui_image_view
+         .animating_views
+         .clone();
++    // Hold a snapshot only for this tick: callbacks/subclass methods may
++    // remove another view while an animation is being advanced.
++    for &view in &views {
++        retain(env, view);
++    }
+     for view in views {
+         update_animation(env, view);
++        release(env, view);
++    }
++}
++
++#[cfg(test)]
++mod lifetime_tests {
++    use super::*;
++    use crate::objc::msg_class;
++
++    #[test]
++    fn animating_image_view_does_not_retain_itself_forever() {
++        let _lock = crate::environment::ENVIRONMENT_TEST_LOCK.lock().unwrap();
++        let mut environment = crate::environment::touch_test_environment();
++        let env = &mut environment;
++        let pool: id = msg_class![env; NSAutoreleasePool new];
++        let image: id = msg_class![env; UIImage new];
++        let images: id = msg_class![env; NSArray arrayWithObject:image];
++        let view: id = msg_class![env; UIImageView alloc];
++        let frame = CGRect::default();
++        let view: id = msg![env; view initWithFrame:frame];
++        () = msg![env; view setAnimationImages:images];
++        () = msg![env; view startAnimating];
++        assert_eq!(env.framework_state.uikit.ui_view.ui_image_view.animating_views, vec![view]);
++        () = msg![env; view release];
++        assert!(env.framework_state.uikit.ui_view.ui_image_view.animating_views.is_empty());
++        () = msg![env; image release];
++        () = msg![env; pool drain];
+     }
+ }
+diff --git a/src/frameworks/uikit/ui_view/ui_scroll_view.rs b/src/frameworks/uikit/ui_view/ui_scroll_view.rs
+index dfffec99..f78de860 100644
+--- a/src/frameworks/uikit/ui_view/ui_scroll_view.rs
++++ b/src/frameworks/uikit/ui_view/ui_scroll_view.rs
+@@ -13,7 +13,7 @@ use crate::frameworks::core_graphics::{CGFloat, CGPoint, CGRect, CGSize};
+ use crate::frameworks::foundation::NSInteger;
+ use crate::frameworks::uikit::ui_geometry::UIEdgeInsets;
+ use crate::objc::{
+-    id, impl_HostObject_with_superclass, msg, nil, objc_classes, todo_objc_setter, ClassExports,
++    id, impl_HostObject_with_superclass, msg, msg_class, nil, objc_classes, todo_objc_setter, ClassExports,
+     NSZonePtr, SEL,
+ };
+ 
+@@ -155,8 +155,22 @@ pub const CLASSES: ClassExports = objc_classes! {
+     () = msg![env; this setBounds:bounds];
+     () = msg![env; this setNeedsDisplay];
+ }
+-- (())setContentOffset:(CGPoint)offset animated:(bool)_animated {
+-    msg![env; this setContentOffset:offset]
++- (())setContentOffset:(CGPoint)offset animated:(bool)animated {
++    if animated {
++        () = msg_class![env; UIView beginAnimations:nil context:(crate::mem::MutPtr::<()>::null())];
++        () = msg_class![env; UIView setAnimationDuration:0.25f64];
++    }
++    () = msg![env; this setContentOffset:offset];
++    if animated {
++        () = msg_class![env; UIView commitAnimations];
++        let delegate: id = msg![env; this delegate];
++        let selector = env.objc.register_host_selector(
++            "scrollViewDidEndScrollingAnimation:".into(), &mut env.mem,
++        );
++        if delegate != nil && msg![env; delegate respondsToSelector:selector] {
++            () = msg![env; delegate performSelector:selector withObject:this afterDelay:0.25f64];
++        }
++    }
+ }
+ 
+ // MARK: - Content size & inset
+@@ -463,19 +477,20 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+     - (())touchesEnded:(id)_touches withEvent:(id)_event {
+         let host = env.objc.borrow_mut::<UIScrollViewHostObject>(this);
++        let was_dragging = host.dragging;
+         host.locked_axis = None;
+         host.locked_cumulative = (0.0, 0.0);
+         host.dragging = false;
+         let delegate: id = msg![env; this delegate];
+-        if delegate != nil {
++        if was_dragging && delegate != nil {
+             let sel: SEL = env.objc.register_host_selector(
+-                "scrollViewDidEndDecelerating:".to_string(),
++                "scrollViewDidEndDragging:willDecelerate:".to_string(),
+                 &mut env.mem,
+             );
+ 
+             let responds: bool = msg![env; delegate respondsToSelector:sel];
+             if responds {
+-                () = msg![env; delegate scrollViewDidEndDecelerating:this];
++                () = msg![env; delegate scrollViewDidEndDragging:this willDecelerate:false];
+             }
+         }
+     }
+diff --git a/src/lib.rs b/src/lib.rs
+index 1e93e724..5edc5bf5 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -497,22 +497,6 @@ fn run_session<T: Iterator<Item = String>>(
+         std::env::remove_var("TOUCHHLE_POTATO_ANDROID_THUMB2_COMPAT");
+     }
+ 
+-    if matches!(app_id, "at.source.potpan" | "at.source.potato3D") {
+-        unsafe {
+-            std::env::set_var("TOUCHHLE_TOUCH_LOCATION_PORTRAIT_TO_LANDSCAPE", "1");
+-            std::env::set_var("TOUCHHLE_TOUCH_MODE", "right-flip-x");
+-
+-            if cfg!(target_os = "android") {
+-                // Potato Story/Panic must use the same logical GL shape as desktop:
+-                // 480x320 landscape, not Android's current 320x480 Cocos viewport.
+-                std::env::set_var("TOUCHHLE_POTATO_ANDROID_THUMB2_COMPAT", "1");
+-                std::env::set_var("TOUCHHLE_FORCE_LANDSCAPE_VIEWPORT", "1");
+-                std::env::set_var("TOUCHHLE_FORCE_LANDSCAPE_RENDERBUFFER", "1");
+-                std::env::set_var("TOUCHHLE_FORCE_LANDSCAPE_VIEW_BOUNDS", "1");
+-                std::env::set_var("TOUCHHLE_PRESENT_STRETCH_TO_VIEWPORT", "1");
+-            }
+-        }
+-    }
+     // ULTRAHLE_POTATO_LANDSCAPE_END
+ 
+     // Mutant Fridge: its options profile reports landscape UIScreen bounds; this
+@@ -667,6 +651,32 @@ fn run_session<T: Iterator<Item = String>>(
+         let parse_result = options.parse_argument(&option_arg);
+         assert!(parse_result == Ok(true));
+     }
++    if matches!(app_id, "at.source.potpan" | "at.source.potato3D") {
++        unsafe {
++            // iOS 8+ landscape interfaces already lay out their layer, GL
++            // viewport and input in the same coordinate space. Do not force
++            // portrait-era geometry overrides on those profiles.
++            if !(options.landscape_uiscreen_bounds_enabled()
++                && options.present_rotate == Some(0)) {
++                std::env::set_var("TOUCHHLE_TOUCH_LOCATION_PORTRAIT_TO_LANDSCAPE", "1");
++                std::env::set_var("TOUCHHLE_TOUCH_MODE", "right-flip-x");
++
++                if cfg!(target_os = "android") {
++                    // Potato Story/Panic must use the same logical GL shape as desktop:
++                    // 480x320 landscape, not Android's current 320x480 Cocos viewport.
++
++                    std::env::set_var("TOUCHHLE_FORCE_LANDSCAPE_VIEWPORT", "1");
++                    std::env::set_var("TOUCHHLE_FORCE_LANDSCAPE_RENDERBUFFER", "1");
++                    std::env::set_var("TOUCHHLE_FORCE_LANDSCAPE_VIEW_BOUNDS", "1");
++                    std::env::set_var("TOUCHHLE_PRESENT_STRETCH_TO_VIEWPORT", "1");
++                }
++            }
++            if cfg!(target_os = "android") {
++                std::env::set_var("TOUCHHLE_POTATO_ANDROID_THUMB2_COMPAT", "1");
++            }
++        }
++    }
++
+     // Some options update `TOUCHHLE_*` environment flags, and the app picker
+     // may have cached them before these options were applied. Refresh caches so
+     // consumers see the final app-specific settings.
+diff --git a/touchHLE_default_options.txt b/touchHLE_default_options.txt
+index 21242f91..446b750b 100644
+--- a/touchHLE_default_options.txt
++++ b/touchHLE_default_options.txt
+@@ -319,7 +319,8 @@ com.risinghighapps.kingdomprincepro: --device-family=ipad --landscape-right --fo
+ at.source.veggie1: --device-family=iphone --landscape-right --force-composition
+ at.source.tomzom: --device-family=iphone --force-composition
+ at.source.potpan: --device-family=iphone --landscape-right --force-composition
+-at.source.potato3D: --device-family=iphone --landscape-right --force-composition
++# iOS 9 Cocos2d: one landscape coordinate space for layer, backing pixels and touches.
++at.source.potato3D: --device-family=iphone --landscape-right --force-composition --landscape-uiscreen-bounds --present-rotate=0
+ # Mr. Goo draws its UIKit and Unity content in 480x320 landscape coordinates.
+ # Keep both the compositor and EAGL presentation from rotating it a second time.
+ com.tayasui.mrpoofree: --device-family=iphone --landscape-right --fullscreen --force-composition --landscape-uiscreen-bounds --present-rotate=0

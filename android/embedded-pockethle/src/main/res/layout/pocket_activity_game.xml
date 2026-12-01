@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.pockethle.app.GizmondoLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/pocket_game_root" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr" android:background="#080d15" android:keepScreenOn="true">
+ <FrameLayout android:id="@+id/pocket_game_area" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="148dp" android:layout_marginRight="148dp" android:layout_marginTop="60dp">
+  <android.opengl.GLSurfaceView android:id="@+id/pocket_surface" android:layout_width="match_parent" android:layout_height="match_parent"/>
+  <include layout="@layout/pocket_game_loading" />
+  <TextView android:id="@+id/pocket_fps_overlay" style="@style/pocket_GameFpsOverlay" />
+  <TextView android:id="@+id/pocket_ips_overlay" style="@style/pocket_GameFpsOverlay" />
+  <TextView android:id="@+id/pocket_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"/>
+ </FrameLayout>
+ <com.pockethle.app.GizmondoControls android:id="@+id/pocket_game_controls" android:layout_width="match_parent" android:layout_height="match_parent"/>
+
+</com.pockethle.app.GizmondoLayout>

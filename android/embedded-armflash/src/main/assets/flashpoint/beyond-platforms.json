@@ -1,0 +1,1709 @@
+{
+  "source": "https://flashpointarchive.org/datahub/Platforms",
+  "revision": 11482,
+  "retrieved": "2026-11-30",
+  "platforms": [
+    {
+      "name": "Flash",
+      "applications": [
+        "FPSoftware\\Flash\\flashplayer_32_sa.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-flash"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "HTML5",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe",
+        "FPSoftware\\startChrome.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-html5"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Shockwave",
+      "applications": [
+        "FPSoftware\\Shockwave\\PJ101\\SPR.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-shockwave"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Unity",
+      "applications": [
+        "FPSoftware\\startUnity.bat",
+        "FPSoftware\\startUnityFF.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-unity"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Java",
+      "applications": [
+        "FPSoftware\\startJava.bat",
+        "FPSoftware\\startJavaInBrowser.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-java"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Vitalize",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-vitalize"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "EVA",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-eva"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "VRML",
+      "applications": [],
+      "defaultNote": "Multiple, refer to curation tutorial ",
+      "supportPacks": [
+        "supportpack-vrml"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Silverlight",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-silverlight"
+      ],
+      "warning": "Known intermittent Silverlight/Box64 data race; freezes are possible."
+    },
+    {
+      "name": "3DVIA Player",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-3dviaplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Alambik",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-alambik"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Hypercosm",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-hypercosm"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "e-animator",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-eanimator"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Viscape",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-viscape"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "ShiVa3D",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-shiva3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Atmosphere",
+      "applications": [
+        "FPSoftware\\startAtmo212d.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-atmosphere"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Authorware",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-authorware"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "BitMagic",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-bitplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "LiveMath",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-livemath"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "ActiveX",
+      "applications": [
+        "FPSoftware\\startActiveX.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-activex"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "WildTangent",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-wildtangent"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Thing",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-thingviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "TurnTool",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-turntool"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Squeak",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-squeak"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Xara",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-xaraplugin"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Tcl",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-tcl"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Cult3D",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-cult3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "bioPlayer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-bioplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "REBOL",
+      "applications": [
+        "FPSoftware\\startRebol.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-rebol"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Flatland Rover",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-flatlandrover"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "iPix",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-ipix"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Envoy",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-envoy"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Sizzler",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-sizzler"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "SVG",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-svgviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Flick",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-flick"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "SmoothMove Panorama",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-smoothmovepanorama"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "3D Groove GX",
+      "applications": [
+        "FPSoftware\\startGroove.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-3dgroovegx"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Surround Video",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-surroundvideo"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "VReam",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-vream"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "AnimaFlex",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-animaflex"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "AXEL",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-axelplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "NAPLPS",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-naplps"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DPGraph",
+      "applications": [
+        "FPSoftware\\startDPGraph.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-dpgraph"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "WebAnimator",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-webanimator"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "ASAP WebShow",
+      "applications": [
+        "FPSoftware\\startASAPWebshow.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-asapwebshow"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Common Ground",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-commonground"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "mBed",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-mbed"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "MHSV",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-mhsv"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DjVu",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-djvu"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "FreeHand",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-freehand"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Alice",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-alice"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DX Studio",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-dxstudioplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Winds3D",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-winds3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Fractal Viewer",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-fractalviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Burster",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-burster"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Virtuoso",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-virtuoso"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DevalVR",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-devalvr"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Electrifier",
+      "applications": [
+        "FPSoftware\\startBasiliskII.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-common-basiliskii"
+      ],
+      "warning": "Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation."
+    },
+    {
+      "name": "EMBLAZE",
+      "applications": [
+        "FPSoftware\\startNetscapex16.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-emblaze"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "XVR",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-xvr"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "PopCap Plugin",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-popcapplugin"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "ProtoPlay",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-protoplay"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Pulse",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-pulse"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "X3D",
+      "applications": [
+        "FPSoftware\\startView3dscene.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-x3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Formula One",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-formulaone"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "HyperChem",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-hyperchem"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "PointPlus",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-pointplus"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Cyberworld Browser",
+      "applications": [
+        "FPSoftware\\startCyberworld.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-cyberworld"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "HTML+TIME",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-htmltime"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "MegaView",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-megaview"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Calendar Quick",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-calendarquick"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "MrSID",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-mrsid"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Ambulant",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-ambulant"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Blender",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-blender"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "NoteWorthy Composer",
+      "applications": [
+        "FPSoftware\\startNoteWorthyComposer.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-noteworthycomposer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Octree",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-octreeview"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Jutvision",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-jutvision"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "o2c",
+      "applications": [],
+      "defaultNote": "Multiple, refer to curation tutorial ",
+      "supportPacks": [
+        "supportpack-o2cplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Scorch",
+      "applications": [
+        "FPSoftware\\startScorch.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-scorch"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Live Picture",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-livepictureviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Hyper-G",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [],
+      "warning": "Flashpoint publishes no dedicated Hyper-G support pack in this index. A curated game pack must include its runtime."
+    },
+    {
+      "name": "Jamagic",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-jamagic"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Petz",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-petzplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "SVF",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-svfviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Lightning Strike",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-lightningstrike"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Neuron",
+      "applications": [
+        "FPSoftware\\startNeuron.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-neuron"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Glg",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-glgplugin"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "HotSauce",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-hotsauce"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Pixound",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-pixound"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Show It!",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-showit"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Visual WebMap",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-visualwebmap"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "TWF",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-twf"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "RealiView",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-realiview"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "QuickSilver",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-quicksilver"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "AboutPeople",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-aboutpeople"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "AboutTime",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-abouttime"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Mirage",
+      "applications": [
+        "FPSoftware\\startMirage.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-mirage"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Cool 360",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-cool360"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Viola",
+      "applications": [
+        "FPSoftware\\startViola.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-viola"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DeepV",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-deepv"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DFusion",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-dfusion"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "EGI",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-egi"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "fractal eXtreme",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-fractalextreme"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Illuminatus",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-illuminatus"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "PanoramIX",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-panoramix"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Visviva",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-visviva"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "WebGlide",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-webglide"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "GoBit",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-gobit"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Harvard WebShow",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-harvardwebshow"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "JCAMP-DX",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-jcampdx"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "MapGuide",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-mapguide"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "NetWriter",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-netwriter"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "WebXpresso",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-webxpresso"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Web-Active",
+      "applications": [
+        "FPSoftware\\startBasiliskII.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-common-basiliskii"
+      ],
+      "warning": "Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation."
+    },
+    {
+      "name": "Astound",
+      "applications": [
+        "FPSoftware\\startNetscapex16.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-astound"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "SuperCard",
+      "applications": [
+        "FPSoftware\\startBasiliskII.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-common-basiliskii"
+      ],
+      "warning": "Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation."
+    },
+    {
+      "name": "QuickDraw 3D",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-quickdraw3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "20-20 3D Viewer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-20203dviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Animated Widgets",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-animatedwidgets"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Babyz",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-babyz"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "ChemDraw",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-chemdraw"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "FastBid",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-fastbid"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "FIGLeaf",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-figleaf"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Play3D",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-play3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Chem3D",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-chem3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "QuickTime VR",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-quicktime"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "SPX-Plugin",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-spxplugin"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "AudioGraph",
+      "applications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-audiograph"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "XVL Player",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-xvlplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Z3D",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-z3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "MetaStream",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-metastream"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DirectAnimation",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-directanimation"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Anark Client",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-anarkclient"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Chromeffects",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-chromeffects"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Grail",
+      "applications": [
+        "FPSoftware\\startGrail.bat"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-grail"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "O3D",
+      "applications": [
+        "FPSoftware\\Firefox4\\FirefoxPortable.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-o3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Chime",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-chime"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Concerto",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-concerto"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "VoxelStream",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-voxelstream"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "PinkRabbit Viewer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-pinkrabbit"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "QEDPlayer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-qedplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "GDL Web Plug-in",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-gdl"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "GLView",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-glview"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "EarthTime",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-earthtime"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Tulip3D",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-tulip3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Atomic3D",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-atomic3d"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "Castle Game Engine",
+      "applications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-castlegameengine"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "PlayCom",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-playcom"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "3DX Player",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-3dxplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "MatrixEngine",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-matrixengine"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "EptaPlayer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-eptaplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "CrazyTalk",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-crazytalk"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "VirtusPlayer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-virtusplayer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "DigiMask",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-digimask"
+      ],
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "name": "3D VRX Viewer",
+      "applications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "defaultNote": "",
+      "supportPacks": [
+        "supportpack-3dvrxviewer"
+      ],
+      "warning": "Windows compatibility is unverified."
+    }
+  ]
+}

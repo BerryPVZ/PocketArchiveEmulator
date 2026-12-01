@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/dima-xd/armbat",
+  "commit": "cd8aa37bfc243ec54274f57b70b1607cfedc0193",
+  "release": "0.1.5",
+  "apk_sha256": "3af479bf4e9a88ced76a4f0a5b7d4a3e99927fe7dd86232e16bc1c0300f32c43",
+  "scope": "embedded frontend compiled from matching release source, actual native libraries and guest assets embedded"
+}

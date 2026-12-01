@@ -1,0 +1,49 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    
+    <uses-permission android:name="android.permission.VIBRATE" />
+    
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.front" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    
+    <application>
+        <activity android:name="com.armsx.flashpoint.BeyondActivity" android:exported="false" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode" android:windowSoftInputMode="adjustResize" android:process=":armflash_extra" android:theme="@style/Theme.Fp" android:screenOrientation="behind" />
+
+        <activity android:name="com.armsx.flashpoint.BootActivity" android:exported="false" android:theme="@style/Theme.Fp.Boot" android:process=":armflash" android:screenOrientation="behind">
+            </activity>
+
+        
+        <activity android:name="com.armsx.flashpoint.LinkActivity" android:exported="false" android:excludeFromRecents="true" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.NoDisplay" android:process=":armflash" android:screenOrientation="behind">
+            
+            </activity>
+
+        <activity android:name="com.armsx.flashpoint.MainActivity" android:exported="false" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode" android:windowSoftInputMode="adjustResize" android:process=":armflash" android:theme="@style/Theme.Fp" android:screenOrientation="behind" />
+
+        <activity android:name="com.armsx.flashpoint.game.GameActivity" android:exported="false" android:process=":armflash_game" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode" android:theme="@style/Theme.Fp.Game" android:screenOrientation="behind" />
+
+        
+        <provider android:name="com.armsx.flashpoint.data.recent.RecentGamesContentProvider" android:authorities="${applicationId}.romlibrary" android:exported="false" android:process=":armflash" />
+        <activity android:name="com.armsx.flashpoint.data.recent.RecentGamesAccessActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:excludeFromRecents="true" android:noHistory="true" android:exported="false" android:process=":armflash" android:screenOrientation="behind">
+            </activity>
+
+        
+        <activity android:name="com.armsx.flashpoint.win.WinActivity" android:exported="false" android:process=":armflash_game" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode" android:theme="@style/Theme.Fp.Game" android:screenOrientation="behind" />
+
+        
+        <activity android:name="com.armsx.flashpoint.game.GameRelaunch" android:exported="false" android:excludeFromRecents="true" android:noHistory="true" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:process=":armflash" android:screenOrientation="behind" />
+
+        
+        <activity android:name="com.armsx.flashpoint.game.RuffleActivity" android:exported="false" android:process=":armflash_game" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density" android:theme="@style/Theme.Fp.Ruffle" android:screenOrientation="behind">
+            <meta-data android:name="android.app.lib_name" android:value="fpruffle" />
+        </activity>
+
+        
+        <service android:name="com.armsx.flashpoint.discord.DiscordService" android:process=":armflash_discord" android:exported="false" />
+        <activity android:name="com.armsx.flashpoint.discord.DiscordAuthActivity" android:process=":armflash_discord" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:excludeFromRecents="true" android:exported="false" android:screenOrientation="behind" />
+        
+        <receiver android:name="com.armsx.flashpoint.discord.DiscordControlReceiver" android:exported="false" android:process=":armflash" />
+    </application>
+</manifest>

@@ -1,0 +1,119 @@
+<resources>
+    <string name="armbat_search_hint">खोजें</string>
+    <string name="armbat_empty_title">कोई ऐप नहीं</string>
+    <string name="armbat_empty_hint">शुरू करने के लिए APK जोड़ें।</string>
+
+    <string name="armbat_settings">सेटिंग्स</string>
+    <string name="armbat_language">भाषा</string>
+    <string name="armbat_language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="armbat_apps">ऐप्स</string>
+    <string name="armbat_about">परिचय</string>
+    <string name="armbat_version_label">संस्करण</string>
+    <string name="armbat_about_description">64-बिट Android पर 32-बिट ARM ऐप्स चलाता है।</string>
+    <string name="armbat_cancel">रद्द करें</string>
+
+    <string name="armbat_launch">चलाएँ</string>
+    <string name="armbat_launching">शुरू हो रहा है…</string>
+    <string name="armbat_launch_preparing">तैयार किया जा रहा है…</string>
+    <string name="armbat_launch_loading">लोड हो रहा है…</string>
+    <string name="armbat_launch_starting">प्रारंभ हो रहा है…</string>
+    <string name="armbat_launch_dex_read">dex पढ़ा जा रहा है…</string>
+    <string name="armbat_launch_dex_rewrite">अनुकूलित किया जा रहा है…</string>
+    <string name="armbat_launch_dex_write">सहेजा जा रहा है…</string>
+    <string name="armbat_launch_native">लाइब्रेरी लोड हो रही है…</string>
+    <string name="armbat_launch_resources">संसाधन लोड हो रहे हैं…</string>
+    <string name="armbat_guest_channel_name">चल रहे ऐप्स</string>
+    <string name="armbat_guest_notification_text">ऐप बैकग्राउंड में चल रहा है</string>
+    <string name="armbat_guest_notification_close">बंद करें</string>
+    <string name="armbat_delete">हटाएँ</string>
+
+    <string name="armbat_size">आकार</string>
+    <string name="armbat_version">संस्करण</string>
+    <string name="armbat_libraries">लाइब्रेरी</string>
+    <string name="armbat_none">कोई नहीं</string>
+    <string name="armbat_arm32_none_arm64">कोई नहीं (केवल ARM64)</string>
+    <string name="armbat_arm32_none_java">कोई नहीं (केवल JAVA)</string>
+
+    <string name="armbat_error_read_apk">APK पढ़ा नहीं जा सका</string>
+    <string name="armbat_error_already_added">पहले से जोड़ा गया</string>
+    <string name="armbat_error_already_added_detail">%1$s पहले से लाइब्रेरी में है।</string>
+    <string name="armbat_ok">ठीक है</string>
+    <string name="armbat_error_permission">READ_PHONE_STATE अनुमति अस्वीकृत</string>
+    <string name="armbat_storage_access_title">फ़ाइलों तक पहुँच</string>
+    <string name="armbat_storage_access_detail">/sdcard/armbat इस्तेमाल करने के लिए सभी फ़ाइलों तक पहुँच दें।</string>
+    <string name="armbat_error_no_activity">मैनिफ़ेस्ट में कोई गतिविधि नहीं</string>
+    <string name="armbat_error_no_dex">APK में classes.dex नहीं है</string>
+    <string name="armbat_error_not_activity">%1$s कोई गतिविधि नहीं है</string>
+    <string name="armbat_error_activity_not_declared">%1$s मैनिफ़ेस्ट में घोषित नहीं है</string>
+    <string name="armbat_error_no_message">कोई संदेश नहीं</string>
+    <string name="armbat_error_dex_create">%1$s नहीं बनाया जा सका</string>
+    <string name="armbat_error_dex_missing">APK में %1$s नहीं है</string>
+    <string name="armbat_error_dex_publish">%1$s नहीं लिखा जा सका</string>
+
+    <string name="armbat_unit_mb">MB</string>
+    <string name="armbat_unit_kb">KB</string>
+
+    <plurals name="armbat_app_count">
+        <item quantity="one">%d ऐप</item>
+        <item quantity="other">%d ऐप्स</item>
+    </plurals>
+    <string name="armbat_log_level">लॉग स्तर</string>
+    <string name="armbat_log_level_off">बंद</string>
+    <string name="armbat_log_level_error">केवल त्रुटियाँ</string>
+    <string name="armbat_log_level_warn">समस्याएँ</string>
+    <string name="armbat_log_level_info">सामान्य</string>
+    <string name="armbat_log_level_debug">विस्तृत</string>
+    <string name="armbat_log_level_trace">सब कुछ</string>
+    <string name="armbat_widescreen">वाइडस्क्रीन</string>
+    <string name="armbat_widescreen_on">चालू — पूरी स्क्रीन भरता है</string>
+    <string name="armbat_widescreen_off">बंद — ऐप की मूल स्क्रीन रहती है</string>
+
+    <string name="armbat_screen_size">स्क्रीन का आकार</string>
+    <string name="armbat_refresh_rate">रिफ़्रेश दर</string>
+    <string name="armbat_resolution_auto">स्वतः — ऐप की अपनी स्क्रीन</string>
+    <string name="armbat_resolution_native">मूल — %1$d × %2$d</string>
+    <string name="armbat_refresh_auto">स्वतः — ऐप की दर (60 Hz)</string>
+    <string name="armbat_display_inherit">वैश्विक — %1$s</string>
+
+    <string name="armbat_updates">अपडेट</string>
+    <string name="armbat_update_channel">अपडेट चैनल</string>
+    <string name="armbat_update_channel_release">रिलीज़</string>
+    <string name="armbat_update_channel_nightly">Nightly</string>
+    <string name="armbat_update_check">%1$s · जाँचने के लिए टैप करें</string>
+    <string name="armbat_update_checking">जाँच हो रही है…</string>
+    <string name="armbat_update_up_to_date">%1$s · नवीनतम</string>
+    <string name="armbat_update_available">संस्करण %1$s उपलब्ध है</string>
+    <string name="armbat_update_failed">अपडेट की जाँच नहीं हो सकी</string>
+    <string name="armbat_update_title">अपडेट उपलब्ध है</string>
+    <string name="armbat_update_detail">एक नया बिल्ड उपलब्ध है: %1$s।</string>
+    <string name="armbat_update_downloading">डाउनलोड हो रहा है… %1$d%%</string>
+    <string name="armbat_update_now">अपडेट करें</string>
+    <string name="armbat_update_later">बाद में</string>
+    <string name="armbat_install_permission_title">अपडेट इंस्टॉल करने की अनुमति दें</string>
+    <string name="armbat_install_permission_detail">सिस्टम सेटिंग्स में Armbat को अज्ञात ऐप इंस्टॉल करने की अनुमति दें, फिर दोबारा अपडेट करें चुनें।</string>
+    <string name="armbat_silence">जाँच से बचें</string>
+    <string name="armbat_silence_state_default">डिफ़ॉल्ट</string>
+    <string name="armbat_silence_state_edited">अपनी फ़ाइल</string>
+    <string name="armbat_silence_state_off">बंद</string>
+    <string name="armbat_silence_hint">प्रति पंक्ति एक प्रविष्टि। खाली रहने पर बंद।</string>
+    <string name="armbat_silence_save">सहेजें</string>
+    <string name="armbat_silence_reset">रीसेट</string>
+    <string name="armbat_data_unpack_title">गेम डेटा जोड़ें</string>
+    <string name="armbat_data_unpack_where">कहाँ खोलें</string>
+    <string name="armbat_data_unpack_app">गेम</string>
+    <string name="armbat_data_unpack">जोड़ें</string>
+    <string name="armbat_data_unpack_need_app">पहले गेम का APK आयात करें</string>
+    <string name="armbat_data_target_root">ज़िप के अनुसार (Android/obb, Android/data)</string>
+    <string name="armbat_data_target_internal">गेम की आंतरिक फ़ाइलें</string>
+    <string name="armbat_data_target_external">गेम की बाहरी फ़ाइलें</string>
+    <string name="armbat_data_target_data">गेम का डेटा फ़ोल्डर</string>
+    <string name="armbat_data_progress_title">कॉपी हो रहा है</string>
+    <string name="armbat_data_progress_percent">%1$d%%</string>
+    <string name="armbat_data_unknown">%1$s न .obb है न .zip</string>
+    <string name="armbat_data_no_package">%1$s, %2$s का है, जो लाइब्रेरी में नहीं है</string>
+    <string name="armbat_data_done_obb">%1$s जोड़ा गया</string>
+    <string name="armbat_data_done_zip">%1$d फ़ाइलें जोड़ी गईं</string>
+    <string name="armbat_data_empty_zip">%1$s में खोलने के लिए कुछ नहीं है</string>
+    <string name="armbat_data_failed">%1$s कॉपी नहीं हो सका</string>
+    <string name="armbat_data_no_space">%1$s के लिए जगह नहीं है</string>
+</resources>

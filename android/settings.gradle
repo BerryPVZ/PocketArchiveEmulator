@@ -1,0 +1,35 @@
+/*
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at https://mozilla.org/MPL/2.0/.
+ *
+ * Parts of this file are derived from SDL 2's Android project template, which
+ * has a different license. Please see vendor/SDL/LICENSE.txt for details.
+ */
+include ':app'
+
+if (providers.gradleProperty('embeddedUn1box').map { it.toBoolean() }.orElse(false).get()) {
+    if (!file('embedded-un1box/build.gradle.kts').isFile()) {
+        throw new GradleException('Stage Un1box with cosma/embedded/stage-un1box.py first')
+    }
+    include ':embedded-un1box'
+}
+
+if (providers.gradleProperty('embeddedBrew').map { it.toBoolean() }.orElse(false).get()) {
+    if (!file('embedded-brew/build.gradle').isFile()) {
+        throw new GradleException('Stage Brew2Droid with cosma/embedded/stage-brew2droid.py first')
+    }
+    include ':embedded-brew'
+}
+
+if (providers.gradleProperty('embeddedBada').map { it.toBoolean() }.orElse(false).get()) {
+    include ':embedded-bada'
+    project(':embedded-bada').projectDir = file('embedded-bada/source/frontends/pocket-android/app')
+    if (!project(':embedded-bada').projectDir.exists()) {
+        throw new GradleException('Stage Badanaut with cosma/embedded/stage-badanaut.py first')
+    }
+}
+
+include ':embedded-armflash'
+
+include ':embedded-pockethle', ':embedded-armbat'

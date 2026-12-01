@@ -1,0 +1,10 @@
+<resources>
+    <color name="pocket_primary">#3F51B5</color>
+    <color name="pocket_primary_dark">#303F9F</color>
+    <color name="pocket_accent">#FF4081</color>
+    <color name="pocket_background_light">#FAFAFA</color>
+    <color name="pocket_background_dark">#101418</color>
+    <color name="pocket_surface_dark">#1B1F24</color>
+    <color name="pocket_grid_icon_bg">#EDEDF4</color>
+    <color name="pocket_card_stroke">#1F000000</color>
+</resources>

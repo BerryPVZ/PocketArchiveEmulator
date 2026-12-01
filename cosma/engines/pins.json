@@ -1,0 +1,58 @@
+{
+  "touchhle": {
+    "repository": "https://github.com/touchHLE/touchHLE",
+    "commit": "d34530b52174e8a4f1fe43178cc4fb0c99506f9f",
+    "patch": "touchhle.patch",
+    "extra_file": "../../src/android_launch.rs \u2192 src/android_launch.rs"
+  },
+  "klug": {
+    "repository": "https://github.com/KlugKlugTG/HyperHLE-Fork",
+    "commit": "4872c65cfc027532dba20382969399b78d476927",
+    "patch": "klug.patch",
+    "extra_file": "../../src/android_launch.rs \u2192 src/android_launch.rs",
+    "rust": "1.97.1"
+  },
+  "taphle": {
+    "repository": "https://github.com/ephun/tapHLE",
+    "commit": "f76cbb537a2bb5d5a6e17c25fbfc62f1fc870944",
+    "patch": "taphle.patch",
+    "extra_file": "../../src/android_launch.rs \u2192 crates/taphle/src/android_launch.rs",
+    "rust": "1.97.1"
+  },
+  "berry": {
+    "repository": "https://github.com/BerryPVZ/HyperHLE-Fork",
+    "commit": "1d98d5925e64641f3694761129c12b9ee0c9866e",
+    "patch": "berry.patch",
+    "extra_file": "../../src/android_launch.rs \u2192 src/android_launch.rs",
+    "rust": "1.97.1"
+  },
+  "titanium": {
+    "repository": "https://github.com/Gitsnup/titaniumHLE",
+    "commit": "0dbd72cd9296efad2597227548274e1813855631",
+    "patch": "titanium.patch",
+    "extra_file": "../../src/android_launch.rs \u2192 src/android_launch.rs",
+    "rust": "1.97.1"
+  },
+  "reborn": {
+    "repository": "https://github.com/KlugKlugTG/HyperHLE-Reborn",
+    "commit": "44371af545ecbafc2976d9a539a9a353b6c1fd44",
+    "patch": "reborn/integration.patch",
+    "extra_file": "reborn/android_launch.rs \u2192 src/android_launch.rs",
+    "library": "libtouchHLE_reborn.so",
+    "rust": "1.99.1",
+    "android_ndk": "25.2.9519653",
+    "source_bundle": "reborn/upstream.bundle",
+    "resource_prefix": "cosma/engines/reborn/"
+  },
+  "rebornexp": {
+    "repository": "https://github.com/Zanuaimi/HyperHLE-Reborn-Experimental",
+    "commit": "a8c8078c118d9f7588d98dc2e498044b864b1e53",
+    "patch": "rebornexp/integration.patch",
+    "extra_file": "rebornexp/android_launch.rs \u2192 src/android_launch.rs",
+    "library": "libtouchHLE_rebornexp.so",
+    "rust": "1.99.1",
+    "android_ndk": "25.2.9519653",
+    "source_bundle": "rebornexp/upstream.bundle",
+    "resource_prefix": "cosma/engines/rebornexp/"
+  }
+}

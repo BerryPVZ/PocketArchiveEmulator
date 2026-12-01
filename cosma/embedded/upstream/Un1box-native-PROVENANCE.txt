@@ -1,0 +1,26 @@
+# Un1box perf APK
+
+Built 2026-11-27T13:50:43Z by run 323 of this workflow.
+
+- application revision: 4f51981a0aa0fdd3bdffb1fac387c3b1f65bb0e1 (KlugKlugTG/Un1box)
+- engine revision: f3ffaa1d23d33a2dbc9bb976a0f6805889ede92e (KlugKlugTG/qemu-ios 1955aea6930119c34b968c0596dc3cd72d67e839)
+- engine build: arm64-v8a, NDK 28.2.13676358, --android-api 29, 4 jobs
+- firmwarekit: built from crates/lighttouch-firmware (Rust 1.99.1 aarch64-linux-android, activation + iBoot32Patcher compiled in-process)
+- USB / app-service helpers: built from Android/packaging/build-mobile-android.py + Android/native-services/lt_appservice.c
+- guest tools & serial-49 itpacks: guest-package run 46002278868
+- ARM64 ANGLE provider: angle-arm64-v8a-4a5ccd7 (angle-lighttouch-arm64-v8a.tar.gz), closure e0bb836b87e5d99180dc53ef16584c98464595fcfd1bbca730cb86d95f2a9874, notices fd347012371a6c9c886c468f9b451b204d3022706701c0413a5802e8883ee626
+- variant: release (debuggable: true)
+- application: org.un1box.android, signed with the debug keystore (aa60e7f64e30cab575cad7e0c51c7ef5235c144bdecfef951c4b59711a3de934)
+- jailbreak build: no (preparations are stock; use the Jailbreak APK workflow for one)
+
+## Engine commits in 1955aea6930119c34b968c0596dc3cd72d67e839 that are not in main
+
+{"message":"Not Found","documentation_url":"https://docs.github.com/rest/commits/commits#compare-two-commits","status":"404"}- (compare unavailable)
+
+## Engine switches for an A/B on the phone
+
+A debuggable APK reads KEY=VALUE lines from its own files/debug-env, for example:
+
+    adb shell run-as org.un1box.android sh -c "printf 'LT_BQL_SPIN=off\n' > files/debug-env"
+
+Each run is a full engine start, so measure the same scene twice per setting.

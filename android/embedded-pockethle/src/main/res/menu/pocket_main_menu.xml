@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/pocket_action_backup" android:title="Save library backup (ZIP)" app:showAsAction="never" />
+    <item android:id="@+id/pocket_action_restore" android:title="Restore library backup (ZIP)" app:showAsAction="never" />
+    <item
+        android:id="@+id/pocket_action_settings"
+        android:icon="@drawable/pocket_ic_settings"
+        android:title="@string/pocket_menu_settings"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/pocket_action_about"
+        android:title="@string/pocket_menu_about"
+        app:showAsAction="never" />
+</menu>

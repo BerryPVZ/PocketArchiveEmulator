@@ -1,0 +1,71 @@
+<resources>
+    <string name="pocket_app_name">PocketHLE-Reborn</string>
+    <string name="pocket_game_loading">Loading...</string>
+    <string name="pocket_settings_title">Settings</string>
+    <string name="pocket_game_settings_title">Game settings</string>
+    <string name="pocket_about_title">About</string>
+    <string name="pocket_empty_library">No games yet.\nTap “+” to import a game or installer.</string>
+    <string name="pocket_import_cab">Import game or installer</string>
+    <string name="pocket_import_in_progress">Importing…</string>
+    <string name="pocket_import_success">Imported %1$s</string>
+    <string name="pocket_import_failed">Import failed: %1$s</string>
+    <string name="pocket_error_listing_games">Could not list games: %1$s</string>
+    <string name="pocket_action_settings">Settings</string>
+    <string name="pocket_action_remove">Remove</string>
+    <string name="pocket_action_more">More options</string>
+    <string name="pocket_remove_title">Remove game?</string>
+    <string name="pocket_remove_message">This permanently deletes %1$s, its installed files, saves and per-game settings.</string>
+    <string name="pocket_remove">Remove</string>
+    <string name="pocket_run_failed_no_id">No game id supplied.</string>
+    <string name="pocket_menu_settings">Settings</string>
+    <string name="pocket_menu_about">About</string>
+
+    
+    <string name="pocket_pref_screen_title">Screen</string>
+    <string name="pocket_pref_screen_summary">Screen size reported to the game. Choose the size the game was designed for; this does not rotate the picture. Restart the game to apply.</string>
+    <string name="pocket_pref_rotation_title">Rotate display</string>
+    <string name="pocket_pref_rotation_summary">Turns the picture without changing the screen size reported to the game. Use this if the picture is sideways. Touch and direction controls follow the rotation.</string>
+
+    <string-array name="pocket_screen_entries">
+        <item>Automatic (Pocket PC)</item>
+        <item>240x320 (QVGA portrait)</item>
+        <item>320x240 (landscape)</item>
+        <item>176x220 (small)</item>
+        <item>240x400 (WQVGA portrait)</item>
+        <item>400x240 (WQVGA landscape)</item>
+        <item>480x640 (VGA portrait)</item>
+        <item>640x480 (VGA landscape)</item>
+        <item>480x800 (WVGA portrait)</item>
+        <item>800x480 (WVGA landscape)</item>
+    </string-array>
+    <string-array name="pocket_screen_values">
+        <item>portrait</item>
+        <item>qvga</item>
+        <item>landscape</item>
+        <item>small_portrait</item>
+        <item>wqvga</item>
+        <item>wqvga_landscape</item>
+        <item>vga</item>
+        <item>vga_landscape</item>
+        <item>wvga</item>
+        <item>wvga_landscape</item>
+    </string-array>
+    <string-array name="pocket_rotation_entries">
+        <item>0°</item>
+        <item>90° clockwise</item>
+        <item>180°</item>
+        <item>90° counter-clockwise</item>
+    </string-array>
+    <string-array name="pocket_rotation_values">
+        <item>none</item>
+        <item>cw90</item>
+        <item>half</item>
+        <item>ccw90</item>
+    </string-array>
+    <string name="pocket_action_play">Play</string>
+    <string name="pocket_action_information">Information</string>
+    <string-array name="pocket_dpad_deadzone_entries"><item>Small (sensitive)</item><item>Medium</item><item>Large (precise)</item></string-array>
+    <string-array name="pocket_dpad_deadzone_values"><item>small</item><item>medium</item><item>large</item></string-array>
+    <string name="pocket_executable_heap_help">Some games need this setting to start or run correctly. It can slow down other games. If a game runs slowly, try turning it off in that game’s settings.</string>
+    <string name="pocket_custom_game_settings">Custom settings</string>
+</resources>

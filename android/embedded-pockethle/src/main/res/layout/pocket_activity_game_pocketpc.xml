@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pocket PC reserves the game surface independently of its controls. -->
+<com.pockethle.app.PocketPcLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pocket_game_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:keepScreenOn="true"
+    android:background="#080D15">
+
+    <LinearLayout
+        android:id="@+id/pocket_content_column"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/pocket_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:visibility="gone"
+            android:background="?attr/colorPrimary"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+
+        </androidx.appcompat.widget.Toolbar>
+
+        <FrameLayout
+            android:id="@+id/pocket_game_area"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@android:color/black">
+
+            <android.opengl.GLSurfaceView
+                android:id="@+id/pocket_surface"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <TextView android:id="@+id/pocket_fps_overlay" style="@style/pocket_GameFpsOverlay" />
+            <TextView android:id="@+id/pocket_ips_overlay" style="@style/pocket_GameFpsOverlay" />
+
+            <include layout="@layout/pocket_game_loading" />
+            <TextView
+                android:id="@+id/pocket_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:background="#B0000000"
+                android:fontFamily="monospace"
+                android:maxLines="6"
+                android:padding="8dp"
+                android:scrollbars="vertical"
+                android:textColor="#FFDDDDDD"
+                android:textSize="12sp" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <com.pockethle.app.PocketPcControls android:id="@+id/pocket_game_controls"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.pockethle.app.PocketPcLayout>

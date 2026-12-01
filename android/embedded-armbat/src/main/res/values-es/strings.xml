@@ -1,0 +1,120 @@
+<resources>
+    <string name="armbat_search_hint">Buscar</string>
+    <string name="armbat_empty_title">SIN APLICACIONES</string>
+    <string name="armbat_empty_hint">Añade un APK para empezar.</string>
+
+    <string name="armbat_settings">Ajustes</string>
+    <string name="armbat_language">Idioma</string>
+    <string name="armbat_language_system">Predeterminado del sistema</string>
+    <string name="armbat_apps">Apps</string>
+    <string name="armbat_about">Acerca de</string>
+    <string name="armbat_version_label">Versión</string>
+    <string name="armbat_about_description">Ejecuta aplicaciones ARM de 32 bits en Android de 64 bits.</string>
+    <string name="armbat_cancel">CANCELAR</string>
+
+    <string name="armbat_launch">INICIAR</string>
+    <string name="armbat_launching">INICIANDO…</string>
+    <string name="armbat_launch_preparing">Preparando…</string>
+    <string name="armbat_launch_loading">Cargando…</string>
+    <string name="armbat_launch_starting">Iniciando…</string>
+    <string name="armbat_launch_dex_read">Leyendo dex…</string>
+    <string name="armbat_launch_dex_rewrite">Optimizando…</string>
+    <string name="armbat_launch_dex_write">Guardando…</string>
+    <string name="armbat_launch_native">Cargando bibliotecas…</string>
+    <string name="armbat_launch_resources">Cargando recursos…</string>
+    <string name="armbat_guest_channel_name">Aplicaciones en ejecución</string>
+    <string name="armbat_guest_notification_text">Una aplicación se está ejecutando en segundo plano</string>
+    <string name="armbat_guest_notification_close">CERRAR</string>
+    <string name="armbat_delete">ELIMINAR</string>
+
+    <string name="armbat_size">TAMAÑO</string>
+    <string name="armbat_version">VERSIÓN</string>
+    <string name="armbat_libraries">BIBLIOTECAS</string>
+    <string name="armbat_none">NINGUNA</string>
+    <string name="armbat_arm32_none_arm64">NINGUNA (SOLO ARM64)</string>
+    <string name="armbat_arm32_none_java">NINGUNA (SOLO JAVA)</string>
+
+    <string name="armbat_error_read_apk">No se pudo leer el APK</string>
+    <string name="armbat_error_already_added">Ya está en la lista</string>
+    <string name="armbat_error_already_added_detail">%1$s ya está en la biblioteca.</string>
+    <string name="armbat_ok">ACEPTAR</string>
+    <string name="armbat_error_permission">Permiso READ_PHONE_STATE denegado</string>
+    <string name="armbat_storage_access_title">Acceso a archivos</string>
+    <string name="armbat_storage_access_detail">Permite el acceso a todos los archivos para que el contenedor use /sdcard/armbat.</string>
+    <string name="armbat_error_no_activity">No hay actividad en el manifiesto</string>
+    <string name="armbat_error_no_dex">No hay classes.dex en el APK</string>
+    <string name="armbat_error_not_activity">%1$s no es una actividad</string>
+    <string name="armbat_error_activity_not_declared">%1$s no está declarada en el manifiesto</string>
+    <string name="armbat_error_no_message">sin mensaje</string>
+    <string name="armbat_error_dex_create">No se pudo crear %1$s</string>
+    <string name="armbat_error_dex_missing">Falta %1$s en el APK</string>
+    <string name="armbat_error_dex_publish">No se pudo escribir %1$s</string>
+
+    <string name="armbat_unit_mb">MB</string>
+    <string name="armbat_unit_kb">KB</string>
+
+    <plurals name="armbat_app_count">
+        <item quantity="one">%d APP</item>
+        <item quantity="other">%d APPS</item>
+    </plurals>
+    <string name="armbat_log_level">Nivel de registro</string>
+    <string name="armbat_log_level_off">Apagado</string>
+    <string name="armbat_log_level_error">Solo errores</string>
+    <string name="armbat_log_level_warn">Problemas</string>
+    <string name="armbat_log_level_info">Normal</string>
+    <string name="armbat_log_level_debug">Detallado</string>
+    <string name="armbat_log_level_trace">Todo</string>
+
+    <string name="armbat_widescreen">Pantalla ancha</string>
+    <string name="armbat_widescreen_on">Activado: ocupa toda la pantalla</string>
+    <string name="armbat_widescreen_off">Desactivado: mantiene la pantalla original</string>
+
+    <string name="armbat_screen_size">Tamaño de pantalla</string>
+    <string name="armbat_refresh_rate">Frecuencia de actualización</string>
+    <string name="armbat_resolution_auto">Automático: la pantalla de la app</string>
+    <string name="armbat_resolution_native">Nativa: %1$d × %2$d</string>
+    <string name="armbat_refresh_auto">Automática: la tasa de la app (60 Hz)</string>
+    <string name="armbat_display_inherit">Global: %1$s</string>
+
+    <string name="armbat_updates">Actualizaciones</string>
+    <string name="armbat_update_channel">Canal de actualizaciones</string>
+    <string name="armbat_update_channel_release">Versión estable</string>
+    <string name="armbat_update_channel_nightly">Nightly</string>
+    <string name="armbat_update_check">%1$s · toca para comprobar</string>
+    <string name="armbat_update_checking">Comprobando…</string>
+    <string name="armbat_update_up_to_date">%1$s · al día</string>
+    <string name="armbat_update_available">Versión %1$s disponible</string>
+    <string name="armbat_update_failed">No se pudieron comprobar las actualizaciones</string>
+    <string name="armbat_update_title">Actualización disponible</string>
+    <string name="armbat_update_detail">Hay una compilación más reciente: %1$s.</string>
+    <string name="armbat_update_downloading">Descargando… %1$d%%</string>
+    <string name="armbat_update_now">ACTUALIZAR</string>
+    <string name="armbat_update_later">MÁS TARDE</string>
+    <string name="armbat_install_permission_title">Permite instalar actualizaciones</string>
+    <string name="armbat_install_permission_detail">Permite que Armbat instale aplicaciones desconocidas en los ajustes del sistema y vuelve a pulsar ACTUALIZAR.</string>
+    <string name="armbat_silence">Evitar comprobaciones</string>
+    <string name="armbat_silence_state_default">Predeterminado</string>
+    <string name="armbat_silence_state_edited">Archivo propio</string>
+    <string name="armbat_silence_state_off">Desactivado</string>
+    <string name="armbat_silence_hint">Una entrada por línea. Vacío significa desactivado.</string>
+    <string name="armbat_silence_save">GUARDAR</string>
+    <string name="armbat_silence_reset">RESTABLECER</string>
+    <string name="armbat_data_unpack_title">Añadir datos del juego</string>
+    <string name="armbat_data_unpack_where">Descomprimir en</string>
+    <string name="armbat_data_unpack_app">Juego</string>
+    <string name="armbat_data_unpack">AÑADIR</string>
+    <string name="armbat_data_unpack_need_app">Importa primero el APK del juego</string>
+    <string name="armbat_data_target_root">Como en el archivo (Android/obb, Android/data)</string>
+    <string name="armbat_data_target_internal">Archivos internos del juego</string>
+    <string name="armbat_data_target_external">Archivos externos del juego</string>
+    <string name="armbat_data_target_data">Carpeta de datos del juego</string>
+    <string name="armbat_data_progress_title">Copiando</string>
+    <string name="armbat_data_progress_percent">%1$d%%</string>
+    <string name="armbat_data_unknown">%1$s no es un .obb ni un .zip</string>
+    <string name="armbat_data_no_package">%1$s pertenece a %2$s, que no está en la biblioteca</string>
+    <string name="armbat_data_done_obb">%1$s añadido</string>
+    <string name="armbat_data_done_zip">%1$d archivos añadidos</string>
+    <string name="armbat_data_empty_zip">No hay nada que descomprimir en %1$s</string>
+    <string name="armbat_data_failed">No se pudo copiar %1$s</string>
+    <string name="armbat_data_no_space">No hay espacio para %1$s</string>
+</resources>

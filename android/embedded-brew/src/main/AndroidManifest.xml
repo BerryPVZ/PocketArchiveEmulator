@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+
+    
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+
+    
+    <application>
+        <activity android:name="io.github.brew.handset.MainActivity" android:exported="false" android:launchMode="singleTop" android:screenOrientation="behind" android:process=":brew">
+            <meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.SettingsActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.GameSettingsActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.ProfilesActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.ProfileSettingsActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.ButtonLayoutActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.ButtonMappingActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.FolderPickerActivity" android:exported="false" android:screenOrientation="behind" android:process=":brew"><meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+        <activity android:name="io.github.brew.handset.GameActivity" android:enableOnBackInvokedCallback="true" android:exported="false" android:screenOrientation="behind" android:resizeableActivity="false" android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|density|uiMode" android:process=":brew">
+            <meta-data android:name="android.app.lib_name" android:value="zeebx_android" />
+        <meta-data android:name="armpple.portrait_panel" android:value="true" /></activity>
+    </application>
+
+</manifest>

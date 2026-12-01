@@ -1,0 +1,24 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    
+    <application>
+        <activity android:name="org.un1box.android.MainActivity" android:exported="false" android:theme="@style/PomeArcUn1boxTheme" android:screenOrientation="behind">
+            </activity>
+        <service android:name="org.un1box.android.FirmwareService" android:exported="false" android:process=":un1box_firmware" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-requested local firmware preparation in userspace" />
+        </service>
+        <service android:name="org.un1box.android.EngineService" android:exported="false" android:process=":un1box_engine" android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-controlled local legacy guest emulation and audio" />
+        </service>
+        <service android:name="org.un1box.android.DownloadService" android:exported="false" android:foregroundServiceType="dataSync" />
+    </application>
+</manifest>

@@ -1,0 +1,117 @@
+{
+  "width": 320,
+  "height": 480,
+  "version": "Badanaut v1.0",
+  "background": "#000000",
+  "labelColor": "#aaaaaa",
+  "tileColor": "#292929",
+  "buttonColor": "#ffffff",
+  "buttonTextColor": "#000000",
+  "pressedColor": "#c8c8c8",
+  "regularFont": "fonts/LiberationSans-Regular.ttf",
+  "boldFont": "fonts/LiberationSans-Bold.ttf",
+  "grid": {
+    "x": 18,
+    "y": 32,
+    "columns": 4,
+    "rows": 4,
+    "stepX": 76,
+    "stepY": 88,
+    "iconSize": 58,
+    "radius": 9,
+    "labelBaseline": 71,
+    "labelSize": 11,
+    "labelWidth": 74,
+    "gamesPerPage": 16
+  },
+  "buttonSize": 18,
+  "footerSize": 12,
+  "footerBaseline": 472,
+  "emptyText": "Open the menu to add a Bada game ZIP.",
+  "emptyHint": "Right-click or hold a game for details.",
+  "settings": [
+    {
+      "key": "scaling",
+      "label": "Screen scaling",
+      "choices": [
+        "fit",
+        "integer"
+      ],
+      "names": [
+        "Fit to window",
+        "Whole pixels"
+      ]
+    },
+    {
+      "key": "filter",
+      "label": "Canvas filtering",
+      "choices": [
+        "nearest",
+        "linear"
+      ],
+      "names": [
+        "Sharp",
+        "Smooth"
+      ]
+    },
+    {
+      "key": "vsync",
+      "label": "Vertical sync",
+      "choices": [
+        true,
+        false
+      ],
+      "names": [
+        "On",
+        "Off"
+      ]
+    },
+    {
+      "key": "fullscreen",
+      "label": "Start games fullscreen",
+      "choices": [
+        true,
+        false
+      ],
+      "names": [
+        "On",
+        "Off"
+      ]
+    }
+  ],
+  "settingsHelp": "Changes apply when a game starts. Games start fullscreen by default. The game keeps its original screen dimensions. F11 toggles fullscreen on desktop.",
+  "menu": {
+    "trigger": [
+      280,
+      0,
+      40,
+      28
+    ],
+    "rect": [
+      110,
+      30,
+      200,
+      72
+    ],
+    "itemHeight": 36,
+    "background": "#292929",
+    "textColor": "#ffffff",
+    "items": [
+      {
+        "id": "importGame",
+        "text": "Open file manager"
+      },
+      {
+        "id": "settings",
+        "text": "Settings"
+      }
+    ]
+  },
+  "pageDots": {
+    "y": 446,
+    "radius": 2.5,
+    "spacing": 11,
+    "active": "#aaaaaa",
+    "inactive": "#444444"
+  }
+}

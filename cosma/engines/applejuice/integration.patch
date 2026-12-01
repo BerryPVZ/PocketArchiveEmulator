@@ -1,0 +1,342 @@
+diff --git a/dev-scripts/make-macos-bundle.sh b/dev-scripts/make-macos-bundle.sh
+index a614b426..24441484 100755
+--- a/dev-scripts/make-macos-bundle.sh
++++ b/dev-scripts/make-macos-bundle.sh
+@@ -39,6 +39,9 @@ if [[ $# == 3 ]]; then
+     plutil -insert CFBundleExecutable -string touchHLE "$APP_NAME.app"/Contents/Info.plist
+     plutil -insert CFBundleIconFile -string "$ICON_NAME" "$APP_NAME.app"/Contents/Info.plist
+     plutil -insert NSHighResolutionCapable -bool YES "$APP_NAME.app"/Contents/Info.plist
++    plutil -insert NSMicrophoneUsageDescription -string \
++        "HyperHLE needs microphone access for games that record sound." \
++        "$APP_NAME.app"/Contents/Info.plist
+ else
+     echo "Incorrect usage."
+     exit 1
+diff --git a/src/android_launch.rs b/src/android_launch.rs
+new file mode 100644
+index 00000000..018b8997
+--- /dev/null
++++ b/src/android_launch.rs
+@@ -0,0 +1,90 @@
++/*
++ * This Source Code Form is subject to the terms of the Mozilla Public
++ * License, v. 2.0. If a copy of the MPL was not distributed with this
++ * file, You can obtain one at https://mozilla.org/MPL/2.0/.
++ */
++//! Decode SDL's Android entry-point arguments before entering the emulator.
++
++use std::ffi::{c_char, c_int, CStr};
++
++/// Copy SDL's C argv, preserving argv[0] for the normal command-line parser.
++///
++/// # Safety
++/// For a positive argc, argv must point to argc readable pointers, and each
++/// non-null pointer must refer to a readable, NUL-terminated C string. SDL
++/// guarantees these buffers remain alive until SDL_main returns.
++pub(crate) unsafe fn arguments(
++    argc: c_int,
++    argv: *const *const c_char,
++) -> Result<Vec<String>, String> {
++    if argc < 0 {
++        return Err("SDL supplied a negative argument count".into());
++    }
++    if argc == 0 {
++        // The regular parser always consumes argv[0], even for the menu.
++        return Ok(vec!["Cosma".into()]);
++    }
++    if argv.is_null() {
++        return Err("SDL supplied a null argument vector".into());
++    }
++    let pointers = unsafe { std::slice::from_raw_parts(argv, argc as usize) };
++    pointers
++        .iter()
++        .enumerate()
++        .map(|(index, &pointer)| {
++            if pointer.is_null() {
++                return Err(format!("SDL argument {index} is null"));
++            }
++            unsafe { CStr::from_ptr(pointer) }
++                .to_str()
++                .map(str::to_owned)
++                .map_err(|_| format!("SDL argument {index} is not valid UTF-8"))
++        })
++        .collect()
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    use std::ffi::CString;
++
++    fn decode(values: &[&str]) -> Vec<String> {
++        let strings: Vec<_> = values.iter().map(|s| CString::new(*s).unwrap()).collect();
++        let pointers: Vec<_> = strings.iter().map(|s| s.as_ptr()).collect();
++        unsafe { arguments(pointers.len() as c_int, pointers.as_ptr()) }.unwrap()
++    }
++
++    #[test]
++    fn selected_ipa_reaches_parser_after_program_name() {
++        let path = "/storage/emulated/0/Android/data/org.cosma.emulator/files/touchHLE_apps/Rescue Roby.ipa";
++        let mut args = decode(&["app_process", path]).into_iter();
++        assert_eq!(args.next().as_deref(), Some("app_process"));
++        // main consumes argv[0]; the selected path must remain after it.
++        assert_eq!(args.next().as_deref(), Some(path));
++        assert_eq!(args.next(), None);
++    }
++
++    #[test]
++    fn explicit_menu_has_no_app_argument() {
++        assert_eq!(decode(&["app_process"]), ["app_process"]);
++        let args = unsafe { arguments(0, std::ptr::null()) }.unwrap();
++        assert_eq!(args.len(), 1);
++    }
++
++    #[test]
++    fn spaces_unicode_and_options_are_preserved() {
++        let values = ["app_process", "/apps/Café 植物.ipa", "--info"];
++        assert_eq!(decode(&values), values);
++    }
++
++    #[test]
++    fn invalid_vectors_fail_instead_of_opening_menu() {
++        assert!(unsafe { arguments(-1, std::ptr::null()) }.is_err());
++        assert!(unsafe { arguments(1, std::ptr::null()) }.is_err());
++        let pointers = [std::ptr::null()];
++        assert!(unsafe { arguments(1, pointers.as_ptr()) }.is_err());
++        let invalid = [0xffu8, 0];
++        let pointers = [invalid.as_ptr().cast()];
++        assert!(unsafe { arguments(1, pointers.as_ptr()) }.is_err());
++    }
++}
+diff --git a/src/environment/app_picker.rs b/src/environment/app_picker.rs
+index a65e9189..82c23575 100644
+--- a/src/environment/app_picker.rs
++++ b/src/environment/app_picker.rs
+@@ -2393,9 +2393,10 @@ fn fit_wallpaper((width, height): (u32, u32), screen: CGSize) -> CGRect {
+ /// Configure only the throwaway launcher environment; guest app options are
+ /// parsed separately after selection, so these dimensions never leak to games.
+ fn configure_picker_display(options: &mut Options, (width, height): (u32, u32)) {
+-    if width <= height || height == 0 {
++    if width == 0 || height == 0 {
+         return;
+     }
++    let (width, height) = (width.max(height), width.min(height));
+     if options.host_screen_size.is_none() {
+         let scale = (540.0 / height as f32).min(1280.0 / width as f32).min(1.0);
+         let wide = (width as f32 * scale).round() as u32;
+diff --git a/src/frameworks/audio_toolbox/audio_components.rs b/src/frameworks/audio_toolbox/audio_components.rs
+index 20d7e555..e527ad68 100644
+--- a/src/frameworks/audio_toolbox/audio_components.rs
++++ b/src/frameworks/audio_toolbox/audio_components.rs
+@@ -155,6 +155,13 @@ pub struct AudioComponentInstanceHostObject {
+     /// `AudioUnitRender` with real host-mic samples when available.
+     pub mic_input_enabled: bool,
+ 
++    /// Absolute host-sample cursor into the shared microphone ring (see
++    /// `crate::audio::mic`), consumed by this unit's `AudioUnitRender` calls.
++    /// Unlike `read_mic_chunk()`'s process-wide cursor, every input unit
++    /// consumes its own timeline so neighbouring render callbacks cannot
++    /// steal each other's samples.
++    pub mic_cursor: u64,
++
+     /// Описание компонента (type, subtype, manufacturer), с которым был
+     /// создан инстанс (из `AudioComponentFindNext` или узла AUGraph).
+     /// Нужно для `kAudioUnitProperty_ClassInfo` — гость идентифицирует юнит
+@@ -210,6 +217,7 @@ impl Default for AudioComponentInstanceHostObject {
+             is_3d_mixer: false,
+             mixer_buses: HashMap::new(),
+             mic_input_enabled: false,
++            mic_cursor: 0,
+             component_desc: None,
+             audio_channel_layouts: HashMap::new(),
+             should_allocate_buffers: HashMap::new(),
+diff --git a/src/frameworks/audio_toolbox/audio_unit.rs b/src/frameworks/audio_toolbox/audio_unit.rs
+index 40de29c2..d38597fb 100644
+--- a/src/frameworks/audio_toolbox/audio_unit.rs
++++ b/src/frameworks/audio_toolbox/audio_unit.rs
+@@ -1655,22 +1655,33 @@ fn fill_mic_input(
+         host_rate
+     };
+     let want = ((frames as f64) * host_rate / dst_rate).ceil() as usize;
++    // Consume from this unit's own cursor into the shared microphone ring
++    // (see `crate::audio::mic`). The process-wide `read_mic_chunk()` cursor
++    // would make neighbouring render callbacks steal samples from each
++    // other, so every input unit keeps its own position instead. Missing
++    // history (unit enabled long after capture started) jumps to the newest
++    // samples; unfilled tails are zeroed, like the AudioQueue input path.
+     let src: Vec<i16> = if crate::android_media::has_microphone() {
+-        let chunk = crate::android_media::read_mic_chunk();
+-        if chunk.is_empty() {
+-            vec![0i16; want]
+-        } else if want <= chunk.len() {
+-            chunk[..want].to_vec()
+-        } else {
+-            // Repeat the tail of the chunk (host delivers in ~20-40ms bursts;
+-            // stretching by repetition keeps the pitch right).
+-            let mut v = Vec::with_capacity(want);
+-            while v.len() < want {
+-                let take = want - v.len();
+-                v.extend_from_slice(&chunk[..take.min(chunk.len())]);
+-            }
+-            v
+-        }
++        let start = {
++            let at = &mut env.framework_state.audio_toolbox;
++            let obj = at
++                .audio_components
++                .audio_component_instances
++                .get_mut(&audio_unit)
++                .expect("mic-enabled RemoteIO unit must exist");
++            let ring_total = crate::audio::mic::total_samples();
++            let cursor = obj.mic_cursor.min(ring_total);
++            // The ring keeps roughly two seconds of history.
++            let start =
++                if ring_total - cursor > 2 * (crate::android_media::MIC_SAMPLE_RATE as u64) {
++                    ring_total.saturating_sub(want as u64)
++                } else {
++                    cursor
++                };
++            obj.mic_cursor = ring_total;
++            start
++        };
++        crate::audio::mic::take_samples(start, want)
+     } else {
+         vec![0i16; want]
+     };
+diff --git a/src/frameworks/avfoundation/av_audio_session.rs b/src/frameworks/avfoundation/av_audio_session.rs
+index b15241f7..1082c043 100644
+--- a/src/frameworks/avfoundation/av_audio_session.rs
++++ b/src/frameworks/avfoundation/av_audio_session.rs
+@@ -609,10 +609,21 @@ pub const CLASSES: ClassExports = objc_classes! {
+ 
+ - (bool)isInputAvailable {
+     // Real answer from the host microphone (Android: AudioManager /
+-    // AudioRecord probe; desktop: no mic bridge, so false).
++    // AudioRecord probe; desktop: CoreAudio probe via mic_macos.c).
+     crate::android_media::has_microphone()
+ }
+ 
++- (NSInteger)inputIsAvailableNumberOfChannels {
++    // Legacy mic-detection pair (iOS 2.0-5.x, deprecated in iOS 6): games of
++    // that era often call the channel-count method and treat 0 as "no
++    // microphone", so it must answer the same question as isInputAvailable.
++    if crate::android_media::has_microphone() {
++        1
++    } else {
++        0
++    }
++}
++
+ // MARK: - Record permission (iOS 8+)
+ 
+ - (NSUInteger)recordPermission {
+diff --git a/src/frameworks/opengles/eagl.rs b/src/frameworks/opengles/eagl.rs
+index 7f4984c0..a45625b6 100644
+--- a/src/frameworks/opengles/eagl.rs
++++ b/src/frameworks/opengles/eagl.rs
+@@ -164,6 +164,7 @@ fn effective_eagl_api(
+         );
+         return kEAGLRenderingAPIOpenGLES2;
+     }
++    // Shared cap covers both forced and normally requested APIs.
+     clamp_forced_api_for_no_gles3(requested, no_gles3)
+ }
+ 
+diff --git a/src/frameworks/uikit.rs b/src/frameworks/uikit.rs
+index 49ddcc61..fa5beea9 100644
+--- a/src/frameworks/uikit.rs
++++ b/src/frameworks/uikit.rs
+@@ -15,6 +15,7 @@ use std::time::Instant;
+ use crate::dyld::{export_c_func, FunctionExports, HostConstant};
+ use crate::frameworks::core_graphics::cg_geometry::CGSize;
+ use crate::mem::{ConstVoidPtr, MutPtr};
++use crate::objc::id;
+ 
+ /// AppleJuiceHLE does not emulate an active iOS Guided Access session.
+ /// `BOOL UIAccessibilityIsVoiceOverRunning(void)`
+@@ -32,9 +33,26 @@ fn UIAccessibilityIsGuidedAccessEnabled(_env: &mut Environment) -> bool {
+     false
+ }
+ 
++/// `void UIAccessibilityPostNotification(
++///     UIAccessibilityPostNotification notification, id argument)`
++///
++/// HyperHLE does not model assistive technologies, so posting an
++/// accessibility notification has no observable effect. Exporting a real
++/// no-op (instead of the generic return-0 stub) silences the "call to
++/// unimplemented function _UIAccessibilityPostNotification" warning; as the
++/// real function returns `void`, there is no value to fake either.
++/// https://developer.apple.com/documentation/uikit/1615130-uiaccessibilitypostnotification
++fn UIAccessibilityPostNotification(
++    _env: &mut Environment,
++    _notification: id,
++    _argument: id,
++) {
++}
++
+ const FUNCTIONS: FunctionExports = &[
+     export_c_func!(UIAccessibilityIsGuidedAccessEnabled()),
+     export_c_func!(UIAccessibilityIsVoiceOverRunning()),
++    export_c_func!(UIAccessibilityPostNotification(_, _)),
+ ];
+ 
+ mod globbert_debug;
+@@ -1216,4 +1234,13 @@ mod accessibility_export_tests {
+             .collect();
+         assert_eq!(exports.len(), 1);
+     }
++
++    #[test]
++    fn accessibility_post_notification_is_exported_as_a_function() {
++        let exports: Vec<_> = super::DYLIB.function_exports.iter()
++            .flat_map(|table| table.iter())
++            .filter(|(name, _)| *name == "_UIAccessibilityPostNotification")
++            .collect();
++        assert_eq!(exports.len(), 1);
++    }
+ }
+diff --git a/src/lib.rs b/src/lib.rs
+index be7b550b..1e93e724 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -219,13 +219,16 @@ fn take_host_exit_request() -> bool {
+     HOST_EXIT_REQUESTED.swap(false, Ordering::AcqRel)
+ }
+ 
++#[cfg(target_os = "android")]
++mod android_launch;
++
+ /// This is the true entry point on Android (SDLActivity calls it after
+ /// initialization). On other platforms the true entry point is in src/bin.rs.
+ #[cfg(target_os = "android")]
+ #[no_mangle]
+ pub extern "C" fn SDL_main(
+-    _argc: std::ffi::c_int,
+-    _argv: *const *const std::ffi::c_char,
++    argc: std::ffi::c_int,
++    argv: *const *const std::ffi::c_char,
+ ) -> std::ffi::c_int {
+     // Rust's default panic handler prints to stderr, but on Android that just
+     // gets discarded, so we set a custom hook to make debugging easier.
+@@ -244,7 +247,7 @@ pub extern "C" fn SDL_main(
+         }
+     }));
+     // Empty args: brings up app picker.
+-    match main([String::new()].into_iter()) {
++    match unsafe { android_launch::arguments(argc, argv) }.and_then(|args| main(args.into_iter())) {
+         Ok(termination) => {
+             let code = termination.map_or(0, |result| result.exit_code());
+             echo!("AppleJuiceHLE finished with status {code}");
+diff --git a/src/paths.rs b/src/paths.rs
+index 9b3b2c0f..a7c2201a 100644
+--- a/src/paths.rs
++++ b/src/paths.rs
+@@ -78,7 +78,7 @@ impl ResourceFile {
+             // On Android, these resources are included as "assets" within the
+             // APK. We access them via SDL2's wrapper of Android's assets API.
+             #[cfg(target_os = "android")]
+-            file: sdl2::rwops::RWops::from_file(path, "r")?,
++            file: sdl2::rwops::RWops::from_file(&format!("cosma/engines/applejuice/{path}"), "r")?,
+ 
+             // On other OSes, resources are accessed as ordinary files.
+             #[cfg(not(target_os = "android"))]

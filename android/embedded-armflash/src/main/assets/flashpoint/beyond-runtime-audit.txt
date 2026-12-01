@@ -1,0 +1,754 @@
+Flashpoint Beyond: Windows launch routing
+
+Every entry uses ARMFlash Wine/Box64, its data server and support-pack installer. These are launcher/dependency checks, not successful device execution tests. Some plugins may crash or render incorrectly; no universal compatibility claim is made.
+
+Unity
+Player: FPSoftware\startUnity.bat / FPSoftware\startUnityFF.bat
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-unity
+Windows compatibility is unverified.
+
+Vitalize
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-vitalize
+Windows compatibility is unverified.
+
+EVA
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-eva
+Windows compatibility is unverified.
+
+VRML
+Player: Use the curated database player; no single default
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-vrweb, supportpack-vrml
+Windows compatibility is unverified.
+
+Silverlight
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-silverlight
+Known intermittent Silverlight/Box64 data race; freezes are possible.
+
+3DVIA Player
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-3dviaplayer
+Windows compatibility is unverified.
+
+Alambik
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-oldcpusimulator, supportpack-common-secureplayer, supportpack-alambik
+Windows compatibility is unverified.
+
+Hypercosm
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-oldcpusimulator, supportpack-common-secureplayer, supportpack-hypercosm
+Windows compatibility is unverified.
+
+e-animator
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-eanimator
+Windows compatibility is unverified.
+
+Viscape
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-common-fpnavigator, supportpack-common-oldcpusimulator, supportpack-viscape
+Windows compatibility is unverified.
+
+ShiVa3D
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-shiva3d
+Windows compatibility is unverified.
+
+Atmosphere
+Player: FPSoftware\startAtmo212d.bat
+Packs: supportpack-common-secureplayer, supportpack-atmosphere
+Windows compatibility is unverified.
+
+Authorware
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-authorware
+Windows compatibility is unverified.
+
+BitMagic
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-bitplayer
+Windows compatibility is unverified.
+
+LiveMath
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-livemath
+Windows compatibility is unverified.
+
+ActiveX
+Player: FPSoftware\startActiveX.bat
+Packs: supportpack-common-secureplayer, supportpack-activex
+Windows compatibility is unverified.
+
+WildTangent
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-wildtangent
+Windows compatibility is unverified.
+
+Thing
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-thingviewer
+Windows compatibility is unverified.
+
+TurnTool
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-turntool
+Windows compatibility is unverified.
+
+Squeak
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-squeak
+Windows compatibility is unverified.
+
+Xara
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-xaraplugin
+Windows compatibility is unverified.
+
+Tcl
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-tcl
+Windows compatibility is unverified.
+
+Cult3D
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-cult3d
+Windows compatibility is unverified.
+
+bioPlayer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-bioplayer
+Windows compatibility is unverified.
+
+REBOL
+Player: FPSoftware\startRebol.bat
+Packs: supportpack-common-secureplayer, supportpack-rebol
+Windows compatibility is unverified.
+
+Flatland Rover
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-common-netscape, supportpack-flatlandrover
+Windows compatibility is unverified.
+
+iPix
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-ipix
+Windows compatibility is unverified.
+
+Envoy
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-envoy
+Windows compatibility is unverified.
+
+Sizzler
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-sizzler
+Windows compatibility is unverified.
+
+SVG
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-svgviewer
+Windows compatibility is unverified.
+
+Flick
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-flick
+Windows compatibility is unverified.
+
+SmoothMove Panorama
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-smoothmovepanorama
+Windows compatibility is unverified.
+
+3D Groove GX
+Player: FPSoftware\startGroove.bat
+Packs: supportpack-common-oldcpusimulator, supportpack-common-secureplayer, supportpack-3dgroovegx
+Windows compatibility is unverified.
+
+Surround Video
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-oldcpusimulator, supportpack-surroundvideo
+Windows compatibility is unverified.
+
+VReam
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-vream
+Windows compatibility is unverified.
+
+AnimaFlex
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-animaflex
+Windows compatibility is unverified.
+
+AXEL
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-axelplayer
+Windows compatibility is unverified.
+
+NAPLPS
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-naplps
+Windows compatibility is unverified.
+
+DPGraph
+Player: FPSoftware\startDPGraph.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-dpgraph
+Windows compatibility is unverified.
+
+WebAnimator
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-webanimator
+Windows compatibility is unverified.
+
+ASAP WebShow
+Player: FPSoftware\startASAPWebshow.bat
+Packs: supportpack-common-fontinstaller, supportpack-common-secureplayer, supportpack-common-netscape, supportpack-asapwebshow
+Windows compatibility is unverified.
+
+Common Ground
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-commonground
+Windows compatibility is unverified.
+
+mBed
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-mbed
+Windows compatibility is unverified.
+
+MHSV
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-mhsv
+Windows compatibility is unverified.
+
+DjVu
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-djvu
+Windows compatibility is unverified.
+
+FreeHand
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-freehand
+Windows compatibility is unverified.
+
+Alice
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-alice
+Windows compatibility is unverified.
+
+DX Studio
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-dxstudioplayer
+Windows compatibility is unverified.
+
+Winds3D
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-winds3d
+Windows compatibility is unverified.
+
+Fractal Viewer
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-fractalviewer
+Windows compatibility is unverified.
+
+Burster
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-burster
+Windows compatibility is unverified.
+
+Virtuoso
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-virtuoso
+Windows compatibility is unverified.
+
+DevalVR
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-devalvr
+Windows compatibility is unverified.
+
+Electrifier
+Player: FPSoftware\startBasiliskII.bat
+Packs: supportpack-common-basiliskii
+Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation.
+
+EMBLAZE
+Player: FPSoftware\startNetscapex16.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape16, supportpack-emblaze
+Windows compatibility is unverified.
+
+XVR
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-xvr
+Windows compatibility is unverified.
+
+ProtoPlay
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-protoplay
+Windows compatibility is unverified.
+
+Pulse
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-common-fpnavigator, supportpack-pulse
+Windows compatibility is unverified.
+
+X3D
+Player: FPSoftware\startView3dscene.bat
+Packs: supportpack-common-secureplayer, supportpack-x3d
+Windows compatibility is unverified.
+
+Formula One
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-formulaone
+Windows compatibility is unverified.
+
+HyperChem
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-hyperchem
+Windows compatibility is unverified.
+
+PointPlus
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-oldcpusimulator, supportpack-pointplus
+Windows compatibility is unverified.
+
+Cyberworld Browser
+Player: FPSoftware\startCyberworld.bat
+Packs: supportpack-common-secureplayer, supportpack-cyberworld
+Windows compatibility is unverified.
+
+HTML+TIME
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-htmltime
+Windows compatibility is unverified.
+
+MegaView
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-megaview
+Windows compatibility is unverified.
+
+Calendar Quick
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-calendarquick
+Windows compatibility is unverified.
+
+MrSID
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-mrsid
+Windows compatibility is unverified.
+
+Ambulant
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-ambulant
+Windows compatibility is unverified.
+
+Blender
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-blender
+Windows compatibility is unverified.
+
+NoteWorthy Composer
+Player: FPSoftware\startNoteWorthyComposer.bat
+Packs: supportpack-common-fontinstaller, supportpack-common-secureplayer, supportpack-common-netscape, supportpack-noteworthycomposer
+Windows compatibility is unverified.
+
+Octree
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-octreeview
+Windows compatibility is unverified.
+
+Jutvision
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-oldcpusimulator, supportpack-jutvision
+Windows compatibility is unverified.
+
+o2c
+Player: Use the curated database player; no single default
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-common-fpnavigator, supportpack-o2cplayer
+Windows compatibility is unverified.
+
+Scorch
+Player: FPSoftware\startScorch.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-fontinstaller, supportpack-scorch
+Windows compatibility is unverified.
+
+Live Picture
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-livepictureviewer
+Windows compatibility is unverified.
+
+Hyper-G
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: None in component index
+Flashpoint publishes no dedicated Hyper-G support pack in this index. A curated game pack must include its runtime.
+
+Jamagic
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-jamagic
+Windows compatibility is unverified.
+
+Petz
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-petzplayer
+Windows compatibility is unverified.
+
+SVF
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-svfviewer
+Windows compatibility is unverified.
+
+Lightning Strike
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-lightningstrike
+Windows compatibility is unverified.
+
+Neuron
+Player: FPSoftware\startNeuron.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape16, supportpack-neuron
+Windows compatibility is unverified.
+
+Glg
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-glgplugin
+Windows compatibility is unverified.
+
+HotSauce
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-oldcpusimulator, supportpack-hotsauce
+Windows compatibility is unverified.
+
+Pixound
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-pixound
+Windows compatibility is unverified.
+
+Show It!
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-showit
+Windows compatibility is unverified.
+
+Visual WebMap
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-visualwebmap
+Windows compatibility is unverified.
+
+TWF
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-twf
+Windows compatibility is unverified.
+
+RealiView
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-realiview
+Windows compatibility is unverified.
+
+QuickSilver
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-quicksilver
+Windows compatibility is unverified.
+
+AboutPeople
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-aboutpeople
+Windows compatibility is unverified.
+
+AboutTime
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-abouttime
+Windows compatibility is unverified.
+
+Mirage
+Player: FPSoftware\startMirage.bat
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-mirage
+Windows compatibility is unverified.
+
+Cool 360
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-cool360
+Windows compatibility is unverified.
+
+Viola
+Player: FPSoftware\startViola.bat
+Packs: supportpack-common-vcxsrv, supportpack-viola
+Windows compatibility is unverified.
+
+DeepV
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-deepv
+Windows compatibility is unverified.
+
+DFusion
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-dfusion
+Windows compatibility is unverified.
+
+EGI
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-egi
+Windows compatibility is unverified.
+
+fractal eXtreme
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-fractalextreme
+Windows compatibility is unverified.
+
+Illuminatus
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-illuminatus
+Windows compatibility is unverified.
+
+PanoramIX
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-panoramix
+Windows compatibility is unverified.
+
+Visviva
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-visviva
+Windows compatibility is unverified.
+
+WebGlide
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-webglide
+Windows compatibility is unverified.
+
+GoBit
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-gobit
+Windows compatibility is unverified.
+
+Harvard WebShow
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-harvardwebshow
+Windows compatibility is unverified.
+
+JCAMP-DX
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-jcampdx
+Windows compatibility is unverified.
+
+MapGuide
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-mapguide
+Windows compatibility is unverified.
+
+NetWriter
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-netwriter
+Windows compatibility is unverified.
+
+WebXpresso
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-webxpresso
+Windows compatibility is unverified.
+
+Web-Active
+Player: FPSoftware\startBasiliskII.bat
+Packs: supportpack-common-basiliskii
+Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation.
+
+Astound
+Player: FPSoftware\startNetscapex16.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape16, supportpack-astound
+Windows compatibility is unverified.
+
+SuperCard
+Player: FPSoftware\startBasiliskII.bat
+Packs: supportpack-common-basiliskii
+Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation.
+
+QuickDraw 3D
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-fpnavigator, supportpack-common-secureplayer, supportpack-quickdraw3d
+Windows compatibility is unverified.
+
+20-20 3D Viewer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-20203dviewer
+Windows compatibility is unverified.
+
+Animated Widgets
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-common-oldcpusimulator, supportpack-animatedwidgets
+Windows compatibility is unverified.
+
+Babyz
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-babyz
+Windows compatibility is unverified.
+
+ChemDraw
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-chemdraw
+Windows compatibility is unverified.
+
+FastBid
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-fastbid
+Windows compatibility is unverified.
+
+FIGLeaf
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-figleaf
+Windows compatibility is unverified.
+
+Play3D
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-play3d
+Windows compatibility is unverified.
+
+Chem3D
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-oldcpusimulator, supportpack-chem3d
+Windows compatibility is unverified.
+
+QuickTime VR
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-quicktime
+Windows compatibility is unverified.
+
+SPX-Plugin
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-spxplugin
+Windows compatibility is unverified.
+
+AudioGraph
+Player: FPSoftware\startNetscape.bat
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-audiograph
+Windows compatibility is unverified.
+
+XVL Player
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-xvlplayer
+Windows compatibility is unverified.
+
+Z3D
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-z3d
+Windows compatibility is unverified.
+
+MetaStream
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-metastream
+Windows compatibility is unverified.
+
+DirectAnimation
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-directanimation
+Windows compatibility is unverified.
+
+Anark Client
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-anarkclient
+Windows compatibility is unverified.
+
+Chromeffects
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-directanimation, supportpack-chromeffects
+Windows compatibility is unverified.
+
+Grail
+Player: FPSoftware\startGrail.bat
+Packs: supportpack-common-secureplayer, supportpack-grail
+Windows compatibility is unverified.
+
+O3D
+Player: FPSoftware\Firefox4\FirefoxPortable.exe
+Packs: supportpack-common-firefox4, supportpack-o3d
+Windows compatibility is unverified.
+
+Chime
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-chime
+Windows compatibility is unverified.
+
+Concerto
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-concerto
+Windows compatibility is unverified.
+
+VoxelStream
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-voxelstream
+Windows compatibility is unverified.
+
+PinkRabbit Viewer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-pinkrabbit
+Windows compatibility is unverified.
+
+QEDPlayer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-qedplayer
+Windows compatibility is unverified.
+
+GDL Web Plug-in
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-gdl
+Windows compatibility is unverified.
+
+GLView
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-glview
+Windows compatibility is unverified.
+
+EarthTime
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-common-netscape, supportpack-earthtime
+Windows compatibility is unverified.
+
+Tulip3D
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-tulip3d
+Windows compatibility is unverified.
+
+Atomic3D
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-atomic3d
+Windows compatibility is unverified.
+
+Castle Game Engine
+Player: FPSoftware\fpnavigator-portable\FPNavigator.exe
+Packs: supportpack-common-fpnavigator, supportpack-castlegameengine
+Windows compatibility is unverified.
+
+PlayCom
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-playcom
+Windows compatibility is unverified.
+
+3DX Player
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-3dxplayer
+Windows compatibility is unverified.
+
+MatrixEngine
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-matrixengine
+Windows compatibility is unverified.
+
+EptaPlayer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-eptaplayer
+Windows compatibility is unverified.
+
+CrazyTalk
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-activex, supportpack-crazytalk
+Windows compatibility is unverified.
+
+VirtusPlayer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-virtusplayer
+Windows compatibility is unverified.
+
+DigiMask
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-digimask
+Windows compatibility is unverified.
+
+3D VRX Viewer
+Player: FPSoftware\FlashpointSecurePlayer.exe
+Packs: supportpack-common-secureplayer, supportpack-3dvrxviewer
+Windows compatibility is unverified.
+

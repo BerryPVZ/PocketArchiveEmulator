@@ -1,0 +1,1204 @@
+.release-cache/
+.gradle/
+**/build/
+**/local.properties
+*.jks
+*.keystore
+# Release payloads restored by tools/bootstrap_release.py
+/android/app/jniLibs/arm64-v8a/libtouchHLE_applejuice.so
+/android/app/jniLibs/arm64-v8a/libtouchHLE_reborn.so
+/android/app/jniLibs/arm64-v8a/libtouchHLE_rebornexp.so
+/android/app/src/main/assets/cosma/audio/archive-boot.wav
+/android/app/src/main/assets/cosma/audio/archive-room.wav
+/android/app/src/main/assets/cosma/audio/touch-bubble.wav
+/android/app/src/main/assets/cosma/catalog.db
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_wallpaper.png
+/android/app/src/main/res/drawable-nodpi/cosma_wrapper_icon.png
+/android/embedded-armbat/src/main/assets/guestplatform.dex
+/android/embedded-armbat/src/main/jniLibs/arm64-v8a/libarmbat_jni.so
+/android/embedded-armbat/src/main/jniLibs/arm64-v8a/libguestsdk.so
+/android/embedded-armflash/src/main/assets/boot/boot_sound.m4a
+/android/embedded-armflash/src/main/assets/boot/part0/00000.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00001.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00002.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00003.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00004.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00005.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00006.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00007.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00008.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00009.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00010.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00011.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00012.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00013.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00014.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00015.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00016.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00017.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00018.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00019.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00020.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00021.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00022.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00023.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00024.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00025.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00026.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00027.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00028.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00029.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00030.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00031.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00032.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00033.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00034.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00035.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00036.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00037.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00038.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00039.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00040.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00041.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00042.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00043.webp
+/android/embedded-armflash/src/main/assets/boot/part0/00044.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00000.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00001.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00002.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00003.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00004.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00005.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00006.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00007.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00008.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00009.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00010.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00011.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00012.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00013.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00014.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00015.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00016.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00017.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00018.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00019.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00020.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00021.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00022.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00023.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00024.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00025.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00026.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00027.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00028.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00029.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00030.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00031.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00032.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00033.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00034.webp
+/android/embedded-armflash/src/main/assets/boot/part1/00035.webp
+/android/embedded-armflash/src/main/assets/cursors/dmz_white.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/3D\ Groove\ GX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/3DVIA\ Player.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/ASAP\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/AXEL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/AboutPeople.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/AboutTime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/ActiveX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Alambik.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Ambulant.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/AnimaFlex.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Atmosphere.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Authorware.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/BitMagic.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Blender.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Burster.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Calendar\ Quick.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Cult3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/DFusion.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/DPGraph.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/DeepV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/EVA.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Envoy.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Extreme.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Flash.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Flatland\ Rover.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Formula\ One.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Fractal\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/FreeHand.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/GoBit.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/HTML5.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Harvard\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/HotSauce.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Hyper-G.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Hypercosm.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Illuminatus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/JCAMP-DX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Java.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Lightning\ Strike.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Live\ Picture.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/LiveMath.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/MHSV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/MapGuide.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/NoteWorthy\ Composer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Octree.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Pixound.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Play3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/PointPlus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/PopCap\ Plugin.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/ProtoPlay.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Pulse.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/REBOL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/SVF.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/ShiVa3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Shockwave.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Show\ It!.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Silverlight.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/SmoothMove\ Panorama.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Squeak.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Surround\ Video.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Tcl.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Thing.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Unity.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/VRML.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Viscape.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Visual\ WebMap.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Vitalize.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/WebAnimator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/X3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/Xara.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/e-animator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/iPix.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Adobe\ Blue/o2c.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/3D\ Groove\ GX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/3DVIA\ Player.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/ASAP\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/AXEL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/AboutPeople.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/AboutTime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/ActiveX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Alambik.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Ambulant.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/AnimaFlex.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Atmosphere.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Authorware.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/BitMagic.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Blender.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Burster.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Calendar\ Quick.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Cult3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/DFusion.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/DPGraph.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/DeepV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/EVA.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Envoy.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Extreme.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Flash.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Flatland\ Rover.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Formula\ One.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Fractal\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/FreeHand.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/GoBit.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/HTML5.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Harvard\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/HotSauce.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Hyper-G.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Hypercosm.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Illuminatus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/JCAMP-DX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Java.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Lightning\ Strike.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Live\ Picture.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/LiveMath.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/MHSV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/MapGuide.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/NoteWorthy\ Composer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Octree.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Pixound.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Play3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/PointPlus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/PopCap\ Plugin.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/ProtoPlay.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Pulse.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/REBOL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/SVF.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/ShiVa3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Shockwave.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Show\ It!.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Silverlight.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/SmoothMove\ Panorama.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Squeak.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Surround\ Video.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Tcl.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Thing.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Unity.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/VRML.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Viscape.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Visual\ WebMap.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Vitalize.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/WebAnimator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/X3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/Xara.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/e-animator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/iPix.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Macintosh/o2c.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/3D\ Groove\ GX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/3DVIA\ Player.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/ASAP\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/AXEL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/AboutPeople.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/AboutTime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/ActiveX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Alambik.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Ambulant.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/AnimaFlex.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Atmosphere.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Authorware.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/BitMagic.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Blender.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Burster.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Calendar\ Quick.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Cult3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/DFusion.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/DPGraph.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/DeepV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/EVA.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Envoy.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Extreme.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Flash.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Flatland\ Rover.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Formula\ One.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Fractal\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/FreeHand.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/GoBit.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/HTML5.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Harvard\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/HotSauce.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Hyper-G.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Hypercosm.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Illuminatus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/JCAMP-DX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Java.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Lightning\ Strike.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Live\ Picture.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/LiveMath.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/MHSV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/MapGuide.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/NoteWorthy\ Composer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Octree.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Pixound.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Play3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/PointPlus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/PopCap\ Plugin.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/ProtoPlay.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Pulse.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/REBOL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/SVF.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/ShiVa3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Shockwave.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Show\ It!.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Silverlight.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/SmoothMove\ Panorama.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Squeak.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Surround\ Video.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Tcl.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Thing.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Unity.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/VRML.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Viscape.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Visual\ WebMap.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Vitalize.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/WebAnimator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/X3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/Xara.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/e-animator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/iPix.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Millennium/o2c.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/3D\ Groove\ GX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/3DVIA\ Player.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Authorware.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Cult3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/DFusion.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/EVA.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Extreme.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Flash.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/GoBit.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/HTML5.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Java.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Lightning\ Strike.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/MHSV_Old_School_Logo.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/MapGuide.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/PopCap\ Plugin.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/QuickTime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/ShiVa3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Shockwave.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Squeak.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Surround\ Video.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Tcl.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Viscape.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/Vitalize.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/LogoSets/Old\ School/iPix.gif
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/20-20\ 3D\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/3D\ Groove\ GX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/3D\ VRX\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/3DVIA\ Player.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/3DX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/ASAP\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/AXEL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/AboutPeople.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/AboutTime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/ActiveX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Alambik.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Alice.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Ambulant.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Anark\ Media.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/AnimaFlex.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Animated\ Widgets.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Astound.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Atmosphere.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Atomic3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/AudioGraph.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Authorware.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Babyz.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/BitMagic.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Blender.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Burster.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Calendar\ Quick.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/ChemDraw.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Chime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Chromeffects.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Common\ Ground.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Concerto.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Cool\ 360.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/CrazyTalk.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Cult3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Cyberworld\ Browser.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DFusion.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DPGraph.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DX\ Studio.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DeepV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DevalVR.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DigiMask\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DirectAnimation.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/DjVu.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/EGI.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/EMBLAZE.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/EVA.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/EarthTime.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Electrifier.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Envoy.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/EptaPlayer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/FIGLeaf.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/FastBid.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Flash.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Flatland\ Rover.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Flick.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Formula\ One.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Fractal\ Viewer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Fractal\ eXtreme.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/FreeHand.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/GDL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Glg.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/GoBit.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Grail.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/HTML+TIME.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/HTML5.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Harvard\ WebShow.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/HotSauce.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Hyper-G.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/HyperChem.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Hypercosm.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Illuminatus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/JCAMP-DX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Jamagic.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Java.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Jutvision.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Lightning\ Strike.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Live\ Picture.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/LiveMath.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/MHSV.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/MapGuide.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/MatrixEngine.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/MegaView.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/MetaStream.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Mirage.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/MrSID.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/NAPLPS.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/NetWriter.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Neuron.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/NoteWorthy\ Composer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/O3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Octree.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/PanoramIX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Petz.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/PinkRabbit.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Pixound.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Play3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/PlayCom.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/PointPlus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/PopCap\ Plugin.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/ProtoPlay.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Pulse.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/QED.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/QuickDraw\ 3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/QuickSilver.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/QuickTime\ VR.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/REBOL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/RealiView.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/SPX.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/SVF.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/SVG.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Scorch.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/ShiVa3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Shockwave.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Show\ It!.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Silverlight.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Sizzler.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/SmoothMove\ Panorama.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Squeak.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/SuperCard.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Surround\ Video.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/TWF.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Tcl.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Thing.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/TurnTool.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Unity.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/VRML.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/VReam.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Viola.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Virtuoso.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Virtus.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Viscape.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Visual\ WebMap.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Visviva.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Vitalize.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Web-Active.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/WebAnimator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/WebGlide.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/WebXpresso.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/WildTangent.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Winds3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/X3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/XVL.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/XVR.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Xara.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/Z3D.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/bioPlayer.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/e-animator.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/iPix.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/mBed.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/Logos/o2c.png
+/android/embedded-armflash/src/main/assets/flashpoint/Data/credits.json
+/android/embedded-armflash/src/main/assets/php.tar.zst
+/android/embedded-armflash/src/main/assets/ruffle/ruffle.js
+/android/embedded-armflash/src/main/assets/ruffle/ruffle_web-wasm_mvp_bg.UMWKJ7EM.wasm
+/android/embedded-armflash/src/main/assets/ruffle/ruffle_web_bg.QDRSAAAZ.wasm
+/android/embedded-armflash/src/main/assets/winrt/FlashpointSecurePlayer.exe
+/android/embedded-armflash/src/main/assets/winrt/iphlpapi-i386.dll
+/android/embedded-armflash/src/main/assets/winrt/xglx/libdrm.so
+/android/embedded-armflash/src/main/assets/winrt/xglx/libgbm.so
+/android/embedded-armflash/src/main/assets/winrt/xglx/swrast_dri.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libarmflash_lsfg.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libasound_module_pcm_android_aserver.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libbox64.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libdiscord_partner_sdk.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libfile_redirect_hook.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libflasharm_discord.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libfpcore.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libfpdriver.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libfpruffle.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libgsl_alloc_hook.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libhook_impl.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libldlinux.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libmain_hook.so
+/android/embedded-armflash/src/main/jniLibs/arm64-v8a/libxkbcomp.so
+/android/embedded-armflash/src/main/res/drawable-nodpi/fp_logo.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_dpad_left.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_dpad_left_pressed.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_dpad_right.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_dpad_right_pressed.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_dpad_up.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_dpad_up_pressed.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_stick_base.png
+/android/embedded-armflash/src/main/res/drawable-nodpi/pad_thumb.png
+/android/embedded-armflash/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+/android/embedded-armflash/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png
+/android/embedded-armflash/src/main/res/raw/pause_music.ogg
+/android/embedded-armflash/src/main/res/raw/sfx_back.wav
+/android/embedded-armflash/src/main/res/raw/sfx_click.wav
+/android/embedded-armflash/src/main/res/raw/sfx_menu.wav
+/android/embedded-armflash/src/main/res/raw/sfx_nav_a.wav
+/android/embedded-armflash/src/main/res/raw/sfx_nav_b.wav
+/android/embedded-armflash/src/main/res/raw/sfx_popup_close.wav
+/android/embedded-armflash/src/main/res/raw/sfx_popup_open.wav
+/android/embedded-armflash/src/main/res/raw/sfx_sleep.wav
+/android/embedded-armflash/src/main/res/raw/sfx_toggle_off.wav
+/android/embedded-armflash/src/main/res/raw/sfx_toggle_on.wav
+/android/embedded-armflash/src/main/res/raw/sfx_wake.wav
+/android/embedded-armflash/src/main/res/raw/ui_music.ogg
+/android/embedded-bada/prebuilt/arm64-v8a/libSDL2_badanaut.so
+/android/embedded-bada/prebuilt/arm64-v8a/libbadanaut_core.so
+/android/embedded-bada/prebuilt/arm64-v8a/libc++_shared.so
+/android/embedded-bada/prebuilt/arm64-v8a/libunicorn.so
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/bada_libs/hard-float/libgcc_s.so.1
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/bada_libs/hard-float/libstdc++.so.6
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/bada_libs/hard-float/libsupc++.so
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/bada_libs/soft-float/libgcc_s.so.1
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/bada_libs/soft-float/libstdc++.so.6
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/bada_libs/soft-float/libsupc++.so
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/assets/notices/third_party/nuklear/nuklear.h
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+/android/embedded-bada/source/frontends/pocket-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+/android/embedded-bada/source/frontends/shared-ui/fonts/LiberationSans-Bold.ttf
+/android/embedded-bada/source/frontends/shared-ui/fonts/LiberationSans-Regular.ttf
+/android/embedded-brew/src/main/assets/keypad/Dpad_Center_Rounded_Outline@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-0@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-1@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-2@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-3@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-4@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-5@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-6@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-7@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-8@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-9@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-asterisk@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-hash@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-left-soft-key@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-left-up@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-left@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-right-down@2x.png
+/android/embedded-brew/src/main/assets/keypad/button-right@2x.png
+/android/embedded-brew/src/main/assets/keypad/pressed-overlay-normal@2x.png
+/android/embedded-brew/src/main/assets/licenses/brew2droid/THIRD-PARTY-NOTICES.txt
+/android/embedded-brew/src/main/assets/zeebo/Action_1.png
+/android/embedded-brew/src/main/assets/zeebo/Action_2.png
+/android/embedded-brew/src/main/assets/zeebo/Action_3.png
+/android/embedded-brew/src/main/assets/zeebo/Action_4.png
+/android/embedded-brew/src/main/assets/zeebo/Analog_Inner.png
+/android/embedded-brew/src/main/assets/zeebo/Analog_Outer.png
+/android/embedded-brew/src/main/assets/zeebo/Dpad_Up.png
+/android/embedded-brew/src/main/assets/zeebo/HOME.png
+/android/embedded-brew/src/main/assets/zeebo/ZL.png
+/android/embedded-brew/src/main/assets/zeebo/ZR.png
+/android/embedded-brew/src/main/jniLibs/arm64-v8a/libzeebx_android.so
+/android/embedded-brew/src/main/res/drawable/ic_launcher_foreground.png
+/android/embedded-brew/src/main/res/mipmap-hdpi/ic_launcher.png
+/android/embedded-brew/src/main/res/mipmap-hdpi/ic_launcher_round.png
+/android/embedded-brew/src/main/res/mipmap-mdpi/ic_launcher.png
+/android/embedded-brew/src/main/res/mipmap-mdpi/ic_launcher_round.png
+/android/embedded-brew/src/main/res/mipmap-xhdpi/ic_launcher.png
+/android/embedded-brew/src/main/res/mipmap-xhdpi/ic_launcher_round.png
+/android/embedded-brew/src/main/res/mipmap-xxhdpi/ic_launcher.png
+/android/embedded-brew/src/main/res/mipmap-xxhdpi/ic_launcher_round.png
+/android/embedded-brew/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+/android/embedded-brew/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+/android/embedded-pockethle/src/main/assets/controller-flat.png
+/android/embedded-pockethle/src/main/assets/keyboard-flat.png
+/android/embedded-pockethle/src/main/assets/shaders/smaa/AreaTex.bin
+/android/embedded-pockethle/src/main/assets/shaders/smaa/SearchTex.bin
+/android/embedded-pockethle/src/main/jniLibs/arm64-v8a/libpockethle_jni.so
+/android/embedded-pockethle/src/main/res/mipmap-hdpi/pocket_ic_launcher.png
+/android/embedded-pockethle/src/main/res/mipmap-mdpi/pocket_ic_launcher.png
+/android/embedded-pockethle/src/main/res/mipmap-xhdpi/pocket_ic_launcher.png
+/android/embedded-pockethle/src/main/res/mipmap-xxhdpi/pocket_ic_launcher.png
+/android/embedded-pockethle/src/main/res/mipmap-xxxhdpi/pocket_ic_launcher.png
+/android/embedded-un1box/src/main/assets/firmware-catalog.json
+/android/embedded-un1box/src/main/assets/guest-tools/OpenGLES
+/android/embedded-un1box/src/main/assets/guest-tools/OpenGLES-1x
+/android/embedded-un1box/src/main/assets/guest-tools/appsync-launch
+/android/embedded-un1box/src/main/assets/guest-tools/armv6.itpack
+/android/embedded-un1box/src/main/assets/guest-tools/armv7.itpack
+/android/embedded-un1box/src/main/assets/guest-tools/httpget-armv7
+/android/embedded-un1box/src/main/assets/guest-tools/it_agent
+/android/embedded-un1box/src/main/assets/guest-tools/it_gltest
+/android/embedded-un1box/src/main/assets/guest-tools/it_initialize
+/android/embedded-un1box/src/main/assets/guest-tools/it_keybag
+/android/embedded-un1box/src/main/assets/guest-tools/it_keybag-armv6
+/android/embedded-un1box/src/main/assets/guest-tools/it_mobilegestalt
+/android/embedded-un1box/src/main/assets/guest-tools/it_msmquiet-legacy.dylib
+/android/embedded-un1box/src/main/assets/guest-tools/it_msmquiet.dylib
+/android/embedded-un1box/src/main/assets/guest-tools/it_pbd
+/android/embedded-un1box/src/main/assets/guest-tools/it_pbd-legacy
+/android/embedded-un1box/src/main/assets/guest-tools/it_prefs
+/android/embedded-un1box/src/main/assets/guest-tools/it_prefs-legacy
+/android/embedded-un1box/src/main/assets/guest-tools/it_seal
+/android/embedded-un1box/src/main/assets/guest-tools/it_seal-legacy
+/android/embedded-un1box/src/main/assets/guest-tools/it_typein.dylib
+/android/embedded-un1box/src/main/assets/guest-tools/itproxy
+/android/embedded-un1box/src/main/assets/guest-tools/ittrust
+/android/embedded-un1box/src/main/assets/guest-tools/launchd-cache-template
+/android/embedded-un1box/src/main/assets/guest-tools/libappsync-legacy.dylib
+/android/embedded-un1box/src/main/assets/guest-tools/libappsync.dylib
+/android/embedded-un1box/src/main/assets/guest-tools/sbdlicon
+/android/embedded-un1box/src/main/assets/guest-tools/sblaunch
+/android/embedded-un1box/src/main/assets/scaling/game-320x480.png
+/android/embedded-un1box/src/main/assets/scaling/game-640x1136.png
+/android/embedded-un1box/src/main/assets/scaling/game-640x960.png
+/android/embedded-un1box/src/main/assets/scaling/game-768x1024.png
+/android/embedded-un1box/src/main/assets/scaling/home-320x480.png
+/android/embedded-un1box/src/main/assets/scaling/home-640x1136.png
+/android/embedded-un1box/src/main/assets/scaling/home-640x960.png
+/android/embedded-un1box/src/main/assets/scaling/home-768x1024.png
+/android/embedded-un1box/src/main/assets/scaling/pixel-320x480.png
+/android/embedded-un1box/src/main/assets/scaling/pixel-640x1136.png
+/android/embedded-un1box/src/main/assets/scaling/pixel-640x960.png
+/android/embedded-un1box/src/main/assets/scaling/pixel-768x1024.png
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libEGL_lighttouch_angle.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libGLESv1_CM_lighttouch_angle.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libGLESv2_lighttouch_angle.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libc++_shared.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libfirmwarekit.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/liblt_appservice.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libqemu-arm.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libun1box_jni.so
+/android/embedded-un1box/src/main/jniLibs/arm64-v8a/libusbmuxd_qemu.so
+/android/embedded-un1box/src/main/res/drawable-nodpi/ic_launcher_foreground.png
+/android/embedded-un1box/src/main/res/mipmap-hdpi/ic_launcher.png
+/android/embedded-un1box/src/main/res/mipmap-mdpi/ic_launcher.png
+/android/embedded-un1box/src/main/res/mipmap-xhdpi/ic_launcher.png
+/android/embedded-un1box/src/main/res/mipmap-xxhdpi/ic_launcher.png
+/android/embedded-un1box/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+/cosma/embedded/audio-source/water-droplet-drip.mp3
+/cosma/embedded/upstream/ARMFlash-7580812.tar.gz
+/cosma/embedded/upstream/Un1box-9cafab8.tar.gz
+/cosma/engines/applejuice/source.bundle
+/cosma/engines/reborn/upstream.bundle
+/cosma/engines/rebornexp/upstream.bundle
+
+# Additional host resources restored from the matching APK
+*.so
+*.dylib
+*.bundle
+*.apk
+/android/app/src/main/assets/cosma/LegStore-LICENSE.txt
+/android/app/src/main/assets/cosma/audio/archive-boot.wav
+/android/app/src/main/assets/cosma/audio/archive-room.wav
+/android/app/src/main/assets/cosma/audio/touch-bubble.wav
+/android/app/src/main/assets/cosma/catalog.db
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/applejuice/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/berryhle/LICENSE
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_default_options.txt
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/COPYING.libgcc
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/COPYING.libsqlite3
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/COPYING.libstdcxx
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/COPYING.libz
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/README.md
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LICENSE.liberation
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LICENSE.noto
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/README.md
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/berryhle/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/klug/LICENSE
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_default_options.txt
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/COPYING.libgcc
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/COPYING.libsqlite3
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/COPYING.libstdcxx
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/COPYING.libz
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/README.md
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LICENSE.liberation
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LICENSE.noto
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/README.md
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/klug/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/reborn/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/cosma/engines/rebornexp/touchHLE_wallpaper.png
+/android/app/src/main/assets/cosma/engines/taphle/LICENSE
+/android/app/src/main/assets/cosma/engines/taphle/default_options.txt
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/COPYING.libgcc
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/COPYING.libsqlite3
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/COPYING.libstdcxx
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/COPYING.libxml2
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/COPYING.libz
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/README.md
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/taphle/dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/taphle/fonts/AlexBrush-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Allura-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Almendra-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Almendra-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Almendra-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Almendra-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Barlow-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Barlow-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Barlow-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Barlow-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/BarlowCondensed-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/BarlowCondensed-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/BarlowCondensed-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/BarlowCondensed-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Besley-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Besley-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Besley-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Besley-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CabinSketch-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CabinSketch-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CharisSIL-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CharisSIL-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CharisSIL-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CharisSIL-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Cinzel-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Cinzel-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CinzelDecorative-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/CinzelDecorative-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/ComicNeue-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/ComicNeue-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/ComicNeue-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/ComicNeue-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Cutive-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Gelasio-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Gelasio-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Gelasio-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Gelasio-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Inter-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Inter-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Inter-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Inter-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Jost-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Jost-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Jost-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Jost-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Kalam-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Kalam-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LICENSE.liberation
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LICENSE.noto
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LibreBaskerville-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LibreBaskerville-Italic.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/LibreBaskerville-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Lobster-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/NotoSansSymbols2-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/PatrickHand-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/README.md
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Tangerine-Bold.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/Tangerine-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/VarelaRound-Regular.ttf
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.alexbrush.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.allura.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.almendra.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.barlow.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.barlowcondensed.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.besley.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.cabinsketch.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.charissil.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.cinzel.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.cinzeldecorative.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.comicneue.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.cutive.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.gelasio.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.inter.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.jost.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.kalam.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.librebaskerville.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.lobster.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.notosanssymbols2.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.patrickhand.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.tangerine.txt
+/android/app/src/main/assets/cosma/engines/taphle/fonts/licenses/LICENSE.varelaround.txt
+/android/app/src/main/assets/cosma/engines/taphle/res/icon.ico
+/android/app/src/main/assets/cosma/engines/taphle/res/icon.png
+/android/app/src/main/assets/cosma/engines/taphle/res/icon_preview.png
+/android/app/src/main/assets/cosma/engines/taphle/res/icon_unofficial.png
+/android/app/src/main/assets/cosma/engines/titanium/LICENSE
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_default_options.txt
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/COPYING.libgcc
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/COPYING.libsqlite3
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/COPYING.libstdcxx
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/COPYING.libxml2
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/COPYING.libz
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/README.md
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LICENSE.liberation
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LICENSE.noto
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/titanium/touchHLE_fonts/README.md
+/android/app/src/main/assets/cosma/engines/touchhle/LICENSE
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_default_options.txt
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/COPYING.libgcc
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/COPYING.libsqlite3
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/COPYING.libstdcxx
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/COPYING.libxml2
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/COPYING.libz
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/README.md
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LICENSE.liberation
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LICENSE.noto
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/cosma/engines/touchhle/touchHLE_fonts/README.md
+/android/app/src/main/assets/cosma/licenses/APKSIG-LICENSE.txt
+/android/app/src/main/assets/cosma/licenses/APKSIG-NOTICE.txt
+/android/app/src/main/assets/cosma/qemu/LightTouch-LICENSE.txt
+/android/app/src/main/assets/cosma/qemu/QEMU-COPYING.txt
+/android/app/src/main/assets/cosma/qemu/README.txt
+/android/app/src/main/assets/cosma/qemu/libc++_shared.so
+/android/app/src/main/assets/cosma/qemu/notices/NOTICE.engine.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/ffmpeg/COPYING.GPLv2
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/ffmpeg/COPYING.GPLv3
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/ffmpeg/COPYING.LGPLv2.1
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/ffmpeg/COPYING.LGPLv3
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/ffmpeg/LICENSE.md
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/Apache-2.0.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/CC0-1.0.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/GPL-2.0-or-later.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/LGPL-2.1-only.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/LGPL-2.1-or-later.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/LLVM-exception.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/LicenseRef-old-glib-tests.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/MIT.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/glib/LICENSES/MPL-1.1.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/keycodemapdb/LICENSE.BSD
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/keycodemapdb/LICENSE.GPL2
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/keycodemapdb/README
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libfdt/BSD-2-Clause
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libfdt/GPL
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libfdt/README.license
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libfdt/SOURCE-NOTICES.txt
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgcrypt/AUTHORS
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgcrypt/COPYING
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgcrypt/COPYING.LIB
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgcrypt/LICENSES
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgpg-error/AUTHORS
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgpg-error/COPYING
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/libgpg-error/COPYING.LIB
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/pcre2/AUTHORS
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/pcre2/COPYING
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/pixman/AUTHORS
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/pixman/COPYING
+/android/app/src/main/assets/cosma/qemu/notices/dependencies/proxy-libintl/COPYING
+/android/app/src/main/assets/cosma/qemu/notices/manifest.json
+/android/app/src/main/assets/cosma/qemu/notices/ndk/NOTICE.txt
+/android/app/src/main/assets/cosma/qemu/notices/ndk/toolchains-llvm-prebuilt-linux-x86_64-NOTICE.txt
+/android/app/src/main/assets/cosma/qemu/notices/ndk/toolchains-llvm-prebuilt-linux-x86_64-sysroot-NOTICE.txt
+/android/app/src/main/assets/cosma/qemu/notices/qemu/COPYING
+/android/app/src/main/assets/cosma/qemu/notices/qemu/COPYING.LIB
+/android/app/src/main/assets/cosma/qemu/notices/qemu/LICENSE
+/android/app/src/main/assets/cosma/qemu/notices/qemu/SELECTED-SOURCE-NOTICES.txt
+/android/app/src/main/assets/cosma/qemu/notices/qemu/hw/arm/powervr/LICENSE.md
+/android/app/src/main/assets/cosma/qemu/notices/qemu/hw/arm/powervr/README.md
+/android/app/src/main/assets/cosma/qemu/notices/qemu/licenses/S5LBox-MIT.txt
+/android/app/src/main/assets/touchHLE_default_options.txt
+/android/app/src/main/assets/touchHLE_dylibs/COPYING.libgcc
+/android/app/src/main/assets/touchHLE_dylibs/COPYING.libsqlite3
+/android/app/src/main/assets/touchHLE_dylibs/COPYING.libstdcxx
+/android/app/src/main/assets/touchHLE_dylibs/COPYING.libz
+/android/app/src/main/assets/touchHLE_dylibs/README.md
+/android/app/src/main/assets/touchHLE_dylibs/libbz2.1.0.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libc++.1.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libc++abi.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libgcc_s.1.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libiconv.2.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libsqlite3.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libstdc++.6.0.9.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libxml2.2.dylib
+/android/app/src/main/assets/touchHLE_dylibs/libz.1.2.3.dylib
+/android/app/src/main/assets/touchHLE_fonts/Arial.ttf
+/android/app/src/main/assets/touchHLE_fonts/LICENSE.liberation
+/android/app/src/main/assets/touchHLE_fonts/LICENSE.noto
+/android/app/src/main/assets/touchHLE_fonts/LiberationMono-Bold.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationMono-BoldItalic.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationMono-Italic.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationMono-Regular.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSans-Bold.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSans-BoldItalic.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSans-Italic.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSans-Regular.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSerif-Bold.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSerif-BoldItalic.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSerif-Italic.ttf
+/android/app/src/main/assets/touchHLE_fonts/LiberationSerif-Regular.ttf
+/android/app/src/main/assets/touchHLE_fonts/NotoSansArabic-Bold.ttf
+/android/app/src/main/assets/touchHLE_fonts/NotoSansArabic-Regular.ttf
+/android/app/src/main/assets/touchHLE_fonts/NotoSansJP-Bold.otf
+/android/app/src/main/assets/touchHLE_fonts/NotoSansJP-Regular.otf
+/android/app/src/main/assets/touchHLE_fonts/NotoSansSC-Bold.otf
+/android/app/src/main/assets/touchHLE_fonts/NotoSansSC-Regular.otf
+/android/app/src/main/assets/touchHLE_fonts/README.md
+/android/app/src/main/assets/touchHLE_fonts/helvetica-bold.ttf
+/android/app/src/main/assets/touchHLE_wallpaper.png

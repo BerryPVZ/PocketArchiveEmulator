@@ -1,0 +1,1 @@
+water-droplet-drip.mp3 is the sample supplied by the user for ARMpple interface feedback. The derived WAV is peak-normalized with short fades. The boot chord and ambience are generated original audio; their recipes are alongside this folder. No additional sample license was supplied.

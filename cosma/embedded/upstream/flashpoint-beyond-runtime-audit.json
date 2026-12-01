@@ -1,0 +1,1998 @@
+{
+  "source": "https://flashpointarchive.org/datahub/Platforms",
+  "excludedPlatforms": [
+    "Flash",
+    "HTML5",
+    "Java",
+    "Shockwave",
+    "PopCap Plugin"
+  ],
+  "platforms": [
+    {
+      "platform": "Flash",
+      "defaultApplications": [
+        "FPSoftware\\Flash\\flashplayer_32_sa.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-browsermode",
+        "supportpack-common-fpnavigator",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-flash"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "HTML5",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe",
+        "FPSoftware\\startChrome.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-browsermode",
+        "supportpack-common-chromium",
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-html5"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Shockwave",
+      "defaultApplications": [
+        "FPSoftware\\Shockwave\\PJ101\\SPR.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-common-secureplayer",
+        "supportpack-shockwave"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Unity",
+      "defaultApplications": [
+        "FPSoftware\\startUnity.bat",
+        "FPSoftware\\startUnityFF.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-unity"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Java",
+      "defaultApplications": [
+        "FPSoftware\\startJava.bat",
+        "FPSoftware\\startJavaInBrowser.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-java"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Vitalize",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-vitalize"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "EVA",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-eva"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "VRML",
+      "defaultApplications": [],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-vrweb",
+        "supportpack-vrml"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Silverlight",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-silverlight"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Known intermittent Silverlight/Box64 data race; freezes are possible."
+    },
+    {
+      "platform": "3DVIA Player",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-3dviaplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Alambik",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-common-secureplayer",
+        "supportpack-alambik"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Hypercosm",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-oldcpusimulator",
+        "supportpack-common-secureplayer",
+        "supportpack-hypercosm"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "e-animator",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-eanimator"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Viscape",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-common-fpnavigator",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-viscape"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "ShiVa3D",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-shiva3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Atmosphere",
+      "defaultApplications": [
+        "FPSoftware\\startAtmo212d.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-atmosphere"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Authorware",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-authorware"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "BitMagic",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-bitplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "LiveMath",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-livemath"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "ActiveX",
+      "defaultApplications": [
+        "FPSoftware\\startActiveX.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "WildTangent",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-wildtangent"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Thing",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-thingviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "TurnTool",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-turntool"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Squeak",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-squeak"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Xara",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-xaraplugin"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Tcl",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-tcl"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Cult3D",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-cult3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "bioPlayer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-bioplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "REBOL",
+      "defaultApplications": [
+        "FPSoftware\\startRebol.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-rebol"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Flatland Rover",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-common-netscape",
+        "supportpack-flatlandrover"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "iPix",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-ipix"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Envoy",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-envoy"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Sizzler",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-sizzler"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "SVG",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-svgviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Flick",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-flick"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "SmoothMove Panorama",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-smoothmovepanorama"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "3D Groove GX",
+      "defaultApplications": [
+        "FPSoftware\\startGroove.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-oldcpusimulator",
+        "supportpack-common-secureplayer",
+        "supportpack-3dgroovegx"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Surround Video",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-surroundvideo"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "VReam",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-vream"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "AnimaFlex",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-animaflex"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "AXEL",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-axelplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "NAPLPS",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-naplps"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DPGraph",
+      "defaultApplications": [
+        "FPSoftware\\startDPGraph.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-dpgraph"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "WebAnimator",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-webanimator"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "ASAP WebShow",
+      "defaultApplications": [
+        "FPSoftware\\startASAPWebshow.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-fontinstaller",
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-asapwebshow"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Common Ground",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-commonground"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "mBed",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-mbed"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "MHSV",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-mhsv"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DjVu",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-djvu"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "FreeHand",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-freehand"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Alice",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-alice"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DX Studio",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-dxstudioplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Winds3D",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-winds3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Fractal Viewer",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-fractalviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Burster",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-burster"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Virtuoso",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-virtuoso"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DevalVR",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-devalvr"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Electrifier",
+      "defaultApplications": [
+        "FPSoftware\\startBasiliskII.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-basiliskii"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation."
+    },
+    {
+      "platform": "EMBLAZE",
+      "defaultApplications": [
+        "FPSoftware\\startNetscapex16.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape16",
+        "supportpack-emblaze"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "XVR",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-xvr"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "PopCap Plugin",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-popcapplugin"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "ProtoPlay",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-protoplay"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Pulse",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-common-fpnavigator",
+        "supportpack-pulse"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "X3D",
+      "defaultApplications": [
+        "FPSoftware\\startView3dscene.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-x3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Formula One",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-formulaone"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "HyperChem",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-hyperchem"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "PointPlus",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-pointplus"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Cyberworld Browser",
+      "defaultApplications": [
+        "FPSoftware\\startCyberworld.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-cyberworld"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "HTML+TIME",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-htmltime"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "MegaView",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-megaview"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Calendar Quick",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-calendarquick"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "MrSID",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-mrsid"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Ambulant",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-ambulant"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Blender",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-blender"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "NoteWorthy Composer",
+      "defaultApplications": [
+        "FPSoftware\\startNoteWorthyComposer.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-fontinstaller",
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-noteworthycomposer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Octree",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-octreeview"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Jutvision",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-jutvision"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "o2c",
+      "defaultApplications": [],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-common-fpnavigator",
+        "supportpack-o2cplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Scorch",
+      "defaultApplications": [
+        "FPSoftware\\startScorch.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-fontinstaller",
+        "supportpack-scorch"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Live Picture",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-livepictureviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Hyper-G",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Flashpoint publishes no dedicated Hyper-G support pack in this index. A curated game pack must include its runtime."
+    },
+    {
+      "platform": "Jamagic",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-jamagic"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Petz",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-petzplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "SVF",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-svfviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Lightning Strike",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-lightningstrike"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Neuron",
+      "defaultApplications": [
+        "FPSoftware\\startNeuron.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape16",
+        "supportpack-neuron"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Glg",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-glgplugin"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "HotSauce",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-hotsauce"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Pixound",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-pixound"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Show It!",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-showit"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Visual WebMap",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-visualwebmap"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "TWF",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-twf"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "RealiView",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-realiview"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "QuickSilver",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-quicksilver"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "AboutPeople",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-aboutpeople"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "AboutTime",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-abouttime"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Mirage",
+      "defaultApplications": [
+        "FPSoftware\\startMirage.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-mirage"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Cool 360",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-cool360"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Viola",
+      "defaultApplications": [
+        "FPSoftware\\startViola.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-vcxsrv",
+        "supportpack-viola"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DeepV",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-deepv"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DFusion",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-dfusion"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "EGI",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-egi"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "fractal eXtreme",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-fractalextreme"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Illuminatus",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-illuminatus"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "PanoramIX",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-panoramix"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Visviva",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-visviva"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "WebGlide",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-webglide"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "GoBit",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-gobit"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Harvard WebShow",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-harvardwebshow"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "JCAMP-DX",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-jcampdx"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "MapGuide",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-mapguide"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "NetWriter",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-netwriter"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "WebXpresso",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-webxpresso"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Web-Active",
+      "defaultApplications": [
+        "FPSoftware\\startBasiliskII.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-basiliskii"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation."
+    },
+    {
+      "platform": "Astound",
+      "defaultApplications": [
+        "FPSoftware\\startNetscapex16.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape16",
+        "supportpack-astound"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "SuperCard",
+      "defaultApplications": [
+        "FPSoftware\\startBasiliskII.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-basiliskii"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Uses the Windows Basilisk II emulator inside Wine; guest plugin availability depends on the curation."
+    },
+    {
+      "platform": "QuickDraw 3D",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-common-secureplayer",
+        "supportpack-quickdraw3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "20-20 3D Viewer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-20203dviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Animated Widgets",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-animatedwidgets"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Babyz",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-babyz"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "ChemDraw",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-chemdraw"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "FastBid",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-fastbid"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "FIGLeaf",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-figleaf"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Play3D",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-play3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Chem3D",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-oldcpusimulator",
+        "supportpack-chem3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "QuickTime VR",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-quicktime"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "SPX-Plugin",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-spxplugin"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "AudioGraph",
+      "defaultApplications": [
+        "FPSoftware\\startNetscape.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-audiograph"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "XVL Player",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-xvlplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Z3D",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-z3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "MetaStream",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-metastream"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DirectAnimation",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-directanimation"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Anark Client",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-anarkclient"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Chromeffects",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-directanimation",
+        "supportpack-chromeffects"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Grail",
+      "defaultApplications": [
+        "FPSoftware\\startGrail.bat"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-grail"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "O3D",
+      "defaultApplications": [
+        "FPSoftware\\Firefox4\\FirefoxPortable.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-firefox4",
+        "supportpack-o3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Chime",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-chime"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Concerto",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-concerto"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "VoxelStream",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-voxelstream"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "PinkRabbit Viewer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-pinkrabbit"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "QEDPlayer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-qedplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "GDL Web Plug-in",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-gdl"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "GLView",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-glview"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "EarthTime",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-common-netscape",
+        "supportpack-earthtime"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Tulip3D",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-tulip3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Atomic3D",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-atomic3d"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "Castle Game Engine",
+      "defaultApplications": [
+        "FPSoftware\\fpnavigator-portable\\FPNavigator.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-fpnavigator",
+        "supportpack-castlegameengine"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "PlayCom",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-playcom"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "3DX Player",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-3dxplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "MatrixEngine",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-matrixengine"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "EptaPlayer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-eptaplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "CrazyTalk",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-activex",
+        "supportpack-crazytalk"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "VirtusPlayer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-virtusplayer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "DigiMask",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-digimask"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    },
+    {
+      "platform": "3D VRX Viewer",
+      "defaultApplications": [
+        "FPSoftware\\FlashpointSecurePlayer.exe"
+      ],
+      "supportPacks": [
+        "supportpack-common-secureplayer",
+        "supportpack-3dvrxviewer"
+      ],
+      "validation": "metadata-only; no Android device execution",
+      "warning": "Windows compatibility is unverified."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/guizmox/PocketHLE",
+  "commit": "3319a9567e145740d779261c2cac62b704dfc1e8",
+  "release": "0.5.0",
+  "apk_sha256": "3390b433aef4bc876122cf56f834a966bd3e7010811630068dd90e0780aac2b8",
+  "scope": "embedded frontend compiled from matching release source, actual native libraries and guest assets embedded"
+}

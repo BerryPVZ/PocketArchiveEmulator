@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="app_name">Badanaut</string>
+  <string name="bada_runtime_needed">Перед запуском игры выберите библиотеку среды Bada.</string>
+  <string name="bada_invalid_runtime">Выберите 32-битную ARM-библиотеку libstdc++ для Bada. Библиотеки Android, ПК и ARM64 не подходят.</string>
+  <string name="bada_game_title">Игра Bada</string>
+  <string name="bada_install_failed">Не удалось подготовить игру Bada: %1$s</string>
+  <string name="bada_share_log">Отправить журнал Bada</string>
+  <string name="bada_log_empty">Сначала запустите игру Bada, затем отправьте журнал.</string>
+  <string name="bada_log_failed">Не удалось подготовить журнал запуска: %1$s</string>
+</resources>

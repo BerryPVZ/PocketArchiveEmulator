@@ -1,0 +1,30 @@
+{
+  "version": "2.5.1",
+  "version_code": 251,
+  "package": "org.cosma.emulator.v2",
+  "certificate_sha256": "d51c5524411c26c12aa7f1a523ca67781943bb2e05d890b36634d25ec817e1b0",
+  "apk_bytes": 511706586,
+  "apk_sha256": "a06a5bf5d550c53233d99e5b9a0eb479570a268757fc0fcee4a7f1ff9de427ac",
+  "unchanged_native_libraries": 44,
+  "changed_native_libraries": [
+    "lib/arm64-v8a/libtouchHLE_applejuice.so"
+  ],
+  "changed_asset_files": [
+    "assets/cosma/engines/applejuice/touchHLE_default_options.txt",
+    "assets/dexopt/baseline.prof"
+  ],
+  "applejuice_base_commit": "0dc152b1851e5c1990cbbf14737a5bac015f11ee",
+  "applejuice_source_commit": "1901d0dbfced59424326def8eeec3a830f2c4aa6",
+  "checks": {
+    "release_build": "passed",
+    "signature_and_original_certificate": "passed",
+    "archive_crc_and_unique_paths": "passed",
+    "arm64_native_payload": "matches locally rebuilt core",
+    "android_min_sdk": 29,
+    "native_library_unit_tests": "907 passed, 0 failed",
+    "TestApp": "not run; LLVM 12 and common-3.0 iPhone SDK unavailable",
+    "device_gameplay": "not run; no connected Android device",
+    "food_fight_boss_crash": "memory growth fixes implemented; resolution not confirmed by device playthrough",
+    "potato_story": "landscape drawable and touch regression passed; Android gameplay not verified"
+  }
+}

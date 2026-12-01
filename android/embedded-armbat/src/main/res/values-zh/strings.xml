@@ -1,0 +1,121 @@
+<resources>
+    <string name="armbat_app_name">Armbat</string>
+
+    <string name="armbat_search_hint">搜索</string>
+    <string name="armbat_empty_title">没有应用</string>
+    <string name="armbat_empty_hint">添加 APK 以开始。</string>
+
+    <string name="armbat_settings">设置</string>
+    <string name="armbat_language">语言</string>
+    <string name="armbat_language_system">跟随系统</string>
+    <string name="armbat_apps">应用</string>
+    <string name="armbat_about">关于</string>
+    <string name="armbat_version_label">版本</string>
+    <string name="armbat_about_description">在 64 位 Android 上运行 32 位 ARM 应用。</string>
+    <string name="armbat_cancel">取消</string>
+
+    <string name="armbat_launch">启动</string>
+    <string name="armbat_launching">正在启动…</string>
+    <string name="armbat_launch_preparing">正在准备…</string>
+    <string name="armbat_launch_loading">正在加载…</string>
+    <string name="armbat_launch_starting">正在启动…</string>
+    <string name="armbat_launch_dex_read">正在读取 dex…</string>
+    <string name="armbat_launch_dex_rewrite">正在优化…</string>
+    <string name="armbat_launch_dex_write">正在保存…</string>
+    <string name="armbat_launch_native">正在加载库…</string>
+    <string name="armbat_launch_resources">正在加载资源…</string>
+    <string name="armbat_guest_channel_name">正在运行的应用</string>
+    <string name="armbat_guest_notification_text">应用正在后台运行</string>
+    <string name="armbat_guest_notification_close">关闭</string>
+    <string name="armbat_delete">删除</string>
+
+    <string name="armbat_size">大小</string>
+    <string name="armbat_version">版本</string>
+    <string name="armbat_libraries">库</string>
+    <string name="armbat_none">无</string>
+    <string name="armbat_arm32_none_arm64">无（仅 ARM64）</string>
+    <string name="armbat_arm32_none_java">无（仅 JAVA）</string>
+
+    <string name="armbat_error_read_apk">无法读取 APK</string>
+    <string name="armbat_error_already_added">已添加</string>
+    <string name="armbat_error_already_added_detail">%1$s 已在应用库中。</string>
+    <string name="armbat_ok">确定</string>
+    <string name="armbat_error_permission">READ_PHONE_STATE 权限被拒绝</string>
+    <string name="armbat_storage_access_title">文件访问权限</string>
+    <string name="armbat_storage_access_detail">请允许访问所有文件，以便容器使用 /sdcard/armbat。</string>
+    <string name="armbat_error_no_activity">清单中没有 Activity</string>
+    <string name="armbat_error_no_dex">APK 中没有 classes.dex</string>
+    <string name="armbat_error_not_activity">%1$s 不是 Activity</string>
+    <string name="armbat_error_activity_not_declared">%1$s 未在清单中声明</string>
+    <string name="armbat_error_no_message">无消息</string>
+    <string name="armbat_error_dex_create">无法创建 %1$s</string>
+    <string name="armbat_error_dex_missing">APK 中缺少 %1$s</string>
+    <string name="armbat_error_dex_publish">无法写入 %1$s</string>
+
+    <string name="armbat_unit_mb">MB</string>
+    <string name="armbat_unit_kb">KB</string>
+
+    <plurals name="armbat_app_count">
+        <item quantity="other">%d 个应用</item>
+    </plurals>
+    <string name="armbat_log_level">日志级别</string>
+    <string name="armbat_log_level_off">关闭</string>
+    <string name="armbat_log_level_error">仅错误</string>
+    <string name="armbat_log_level_warn">问题</string>
+    <string name="armbat_log_level_info">正常</string>
+    <string name="armbat_log_level_debug">详细</string>
+    <string name="armbat_log_level_trace">全部</string>
+
+    <string name="armbat_widescreen">宽屏</string>
+    <string name="armbat_widescreen_on">开 — 占满整个屏幕</string>
+    <string name="armbat_widescreen_off">关 — 保持应用原本的屏幕比例</string>
+
+    <string name="armbat_screen_size">屏幕分辨率</string>
+    <string name="armbat_refresh_rate">刷新率</string>
+    <string name="armbat_resolution_auto">自动 — 应用原本的屏幕</string>
+    <string name="armbat_resolution_native">原生 — %1$d × %2$d</string>
+    <string name="armbat_refresh_auto">自动 — 应用原本的帧率 (60 Hz)</string>
+    <string name="armbat_display_inherit">全局 — %1$s</string>
+
+    <string name="armbat_updates">更新</string>
+    <string name="armbat_update_channel">更新通道</string>
+    <string name="armbat_update_channel_release">正式版</string>
+    <string name="armbat_update_channel_nightly">Nightly</string>
+    <string name="armbat_update_check">%1$s · 点按检查</string>
+    <string name="armbat_update_checking">正在检查…</string>
+    <string name="armbat_update_up_to_date">%1$s · 已是最新</string>
+    <string name="armbat_update_available">有 %1$s 版本可用</string>
+    <string name="armbat_update_failed">无法检查更新</string>
+    <string name="armbat_update_title">有可用更新</string>
+    <string name="armbat_update_detail">有更新的构建版本：%1$s。</string>
+    <string name="armbat_update_downloading">正在下载… %1$d%%</string>
+    <string name="armbat_update_now">更新</string>
+    <string name="armbat_update_later">稍后</string>
+    <string name="armbat_install_permission_title">允许安装更新</string>
+    <string name="armbat_install_permission_detail">请在系统设置中允许 Armbat 安装未知应用，然后再次点按“更新”。</string>
+    <string name="armbat_silence">绕过校验</string>
+    <string name="armbat_silence_state_default">默认</string>
+    <string name="armbat_silence_state_edited">自有文件</string>
+    <string name="armbat_silence_state_off">已关闭</string>
+    <string name="armbat_silence_hint">每行一条记录。留空即关闭。</string>
+    <string name="armbat_silence_save">保存</string>
+    <string name="armbat_silence_reset">重置</string>
+    <string name="armbat_data_unpack_title">添加游戏数据</string>
+    <string name="armbat_data_unpack_where">解压到</string>
+    <string name="armbat_data_unpack_app">游戏</string>
+    <string name="armbat_data_unpack">添加</string>
+    <string name="armbat_data_unpack_need_app">请先导入游戏的 APK</string>
+    <string name="armbat_data_target_root">按压缩包中的结构（Android/obb、Android/data）</string>
+    <string name="armbat_data_target_internal">游戏的内部文件</string>
+    <string name="armbat_data_target_external">游戏的外部文件</string>
+    <string name="armbat_data_target_data">游戏的数据目录</string>
+    <string name="armbat_data_progress_title">正在复制</string>
+    <string name="armbat_data_progress_percent">%1$d%%</string>
+    <string name="armbat_data_unknown">%1$s 不是 .obb 或 .zip</string>
+    <string name="armbat_data_no_package">%1$s 属于 %2$s，但应用库中没有它</string>
+    <string name="armbat_data_done_obb">已添加 %1$s</string>
+    <string name="armbat_data_done_zip">已添加 %1$d 个文件</string>
+    <string name="armbat_data_empty_zip">%1$s 中没有可解压的内容</string>
+    <string name="armbat_data_failed">无法复制 %1$s</string>
+    <string name="armbat_data_no_space">%1$s 空间不足</string>
+</resources>

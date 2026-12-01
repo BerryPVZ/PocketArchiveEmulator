@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.armsx.flashpoint.BeyondLaunchTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-30T23:11:12.697Z" hostname="853003edc6a6" time="0.141">
+  <properties/>
+  <testcase name="everyAdditionalPlatformRoutesOnlyToWindows" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.102"/>
+  <testcase name="scopeExcludesEveryOriginalPlatformAndSecondaryTags" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.006"/>
+  <testcase name="missingMetadataUsesOnlyPublishedDefault" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.002"/>
+  <testcase name="mappedDependencyGraphIsClosed" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.012"/>
+  <testcase name="normalArmflashScopeAndRuffleArePreserved" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.004"/>
+  <testcase name="everyPublishedDefaultHasAWindowsLaunchPath" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.008"/>
+  <testcase name="silverlightAndBatchPlayersAreWindowsWithoutNativeFallback" classname="com.armsx.flashpoint.BeyondLaunchTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

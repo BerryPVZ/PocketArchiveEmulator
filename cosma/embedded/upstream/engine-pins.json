@@ -1,0 +1,31 @@
+{
+  "armflash": {
+    "source_commit": "75808128011fe8c57d4401b33abf175287eb9ce1",
+    "source_archive_sha256": "a0af525207c874d34175c442b7f8393ccacbf22bc2c46e911dc86a3885d7fe1a",
+    "release_tag": "1.6",
+    "assets": [
+      {
+        "name": "ARMFlash-1.6.apk",
+        "url": "https://github.com/jpolo1224/ARMFlash/releases/download/1.6/ARMFlash-1.6.apk",
+        "digest": "sha256:79d035b5a0d01be95a465680fa40ad3307336ff408a52c856e48790ba183a193"
+      }
+    ]
+  },
+  "un1box": {
+    "source_commit": "9cafab8c5c656b5f55e3b02500f54bdb2d405713",
+    "source_archive_sha256": "700fa3662f083338a50de1eb376fa72f1db318cf99187ffc88fcd931b75cfc27",
+    "release_tag": "ci-f3ffaa1-r323",
+    "assets": [
+      {
+        "name": "PROVENANCE.txt",
+        "url": "https://github.com/KlugKlugTG/Un1box/releases/download/ci-f3ffaa1-r323/PROVENANCE.txt",
+        "digest": "sha256:06de3688a1f57318de6a832b4f6f13f08f1b6cc08a7ddb3526c06e4caf940bbf"
+      },
+      {
+        "name": "Un1box-f3ffaa1-arm64-release.apk",
+        "url": "https://github.com/KlugKlugTG/Un1box/releases/download/ci-f3ffaa1-r323/Un1box-f3ffaa1-arm64-release.apk",
+        "digest": "sha256:2d0f3206c435ecbda2ab0390cc8a90ed496ceacede343b13f7e1ec8bc22ae316"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index fa1e7f7..393235d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,10 @@
+ # Changelog
+ 
++## ARMpple Android embedding
++
++- Forward SDL arguments for direct app launch, preserving spaces and options.
++- Scope bundled resources to the separate Reborn-Experimental engine directory.
++
+ This will list notable changes from release to release, and credit the people who contributed them. This mainly covers changes that are visible to end users, so please look at the commit history if you want to know all the details.
+ 
+ Names preceded by an @ are GitHub usernames.
+diff --git a/Cargo.toml b/Cargo.toml
+index d6f6338..88cf7db 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -172,5 +172,9 @@ lto = "fat"
+ # index out of bounds (len 64, index 64) on unusual but valid streams and
+ # panic, taking down the whole emulator. The vendored copy under
+ # vendor/symphonia-codec-aac turns that into a recoverable decode error.
++[profile.release.package.touchHLE]
++opt-level = 2
++codegen-units = 256
++
+ [patch.crates-io]
+ symphonia-codec-aac = { path = "vendor/symphonia-codec-aac" }
+diff --git a/README.md b/README.md
+index fa61804..64c061c 100644
+--- a/README.md
++++ b/README.md
+@@ -1,5 +1,9 @@
+ # HyperHLE-Reborn
+ 
++This source snapshot includes ARMpple's Android embedding adapter: SDL launch
++arguments are forwarded for direct IPA launch, and bundled resources use the
++`cosma/engines/rebornexp/` namespace. Guest API behavior is unchanged.
++
+ <p align="center"><img src="./Picsart_26-10-20_10-43-04-335.jpg" alt="Senses" width="700"></p>
+ HyperHLE-Reborn is a community-maintained fork of [HyperHLE](https://github.com/HyperHLE/HyperHLE), itself based on [touchHLE](https://github.com/touchHLE/touchHLE). The user-facing name of this project is
+ HyperHLE
+diff --git a/src/lib.rs b/src/lib.rs
+index de55b74..de75655 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -24,6 +24,9 @@
+ // so this warning is unhelpful.
+ #![allow(rustdoc::private_intra_doc_links)]
+ 
++#[cfg(target_os = "android")]
++mod android_launch;
++
+ #[macro_use]
+ mod log;
+ mod abi;
+@@ -223,8 +226,8 @@ fn take_host_exit_request() -> bool {
+ #[cfg(target_os = "android")]
+ #[no_mangle]
+ pub extern "C" fn SDL_main(
+-    _argc: std::ffi::c_int,
+-    _argv: *const *const std::ffi::c_char,
++    argc: std::ffi::c_int,
++    argv: *const *const std::ffi::c_char,
+ ) -> std::ffi::c_int {
+     // Rust's default panic handler prints to stderr, but on Android that just
+     // gets discarded, so we set a custom hook to make debugging easier.
+@@ -242,8 +245,14 @@ pub extern "C" fn SDL_main(
+             echo_no_panic!("Panic: {}", payload);
+         }
+     }));
+-    // Empty args: brings up app picker.
+-    match main([String::new()].into_iter()) {
++    let args = match unsafe { android_launch::arguments(argc, argv) } {
++        Ok(args) => args,
++        Err(error) => {
++            echo!("Invalid Android launch arguments: {error}");
++            return 1;
++        }
++    };
++    match main(args.into_iter()) {
+         Ok(termination) => {
+             let code = termination.map_or(0, |result| result.exit_code());
+             echo!("HyperHLE finished with status {code}");
+diff --git a/src/paths.rs b/src/paths.rs
+index 7fc085e..7eaaaed 100644
+--- a/src/paths.rs
++++ b/src/paths.rs
+@@ -78,7 +78,9 @@ impl ResourceFile {
+             // On Android, these resources are included as "assets" within the
+             // APK. We access them via SDL2's wrapper of Android's assets API.
+             #[cfg(target_os = "android")]
+-            file: sdl2::rwops::RWops::from_file(path, "r")?,
++            file: sdl2::rwops::RWops::from_file(
++                &format!("cosma/engines/rebornexp/{path}"), "r"
++            )?,
+ 
+             // On other OSes, resources are accessed as ordinary files.
+             #[cfg(not(target_os = "android"))]

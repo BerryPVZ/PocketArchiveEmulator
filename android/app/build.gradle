@@ -1,0 +1,78 @@
+// SPDX-License-Identifier: MPL-2.0
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+def embedUn1box = findProject(':embedded-un1box') != null
+def embedBrew = findProject(':embedded-brew') != null
+def embedBada = findProject(':embedded-bada') != null
+android {
+    namespace 'org.touchhle.android'
+    compileSdk 37
+    
+    defaultConfig {
+        applicationId 'org.cosma.emulator.v2'
+        minSdk (embedUn1box ? 29 : (embedBrew ? 26 : (embedBada ? 24 : 23)))
+        buildConfigField 'boolean', 'EMBEDDED_BADA', embedBada.toString()
+        buildConfigField 'boolean', 'EMBEDDED_BREW', embedBrew.toString()
+        buildConfigField 'boolean', 'EMBEDDED_UN1BOX', embedUn1box.toString()
+        targetSdk 35
+        versionCode 251
+        versionName '2.5.1'
+        resValue 'string', 'app_name', 'ARMpple iOS'
+        buildConfigField 'String', 'APP_NAME', '"ARMpple iOS"'
+        buildConfigField 'int', 'APP_ICON', 'R.drawable.cosma_icon'
+        manifestPlaceholders = [icon: '@drawable/cosma_icon']
+        ndk { abiFilters 'arm64-v8a' }
+    }
+    androidResources { noCompress += ["wav"] }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+        coreLibraryDesugaringEnabled true
+    }
+    signingConfigs {
+        cosma {
+            if (System.getenv('COSMA_KEYSTORE')) {
+                storeFile file(System.getenv('COSMA_KEYSTORE'))
+                storePassword System.getenv('COSMA_STORE_PASSWORD')
+                keyAlias 'cosma'
+                keyPassword System.getenv('COSMA_STORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig System.getenv('COSMA_KEYSTORE') ? signingConfigs.cosma : signingConfigs.debug
+            minifyEnabled false
+            debuggable false
+        }
+    }
+    sourceSets.main {
+        jniLibs.srcDirs = (embedUn1box || embedBada) ? ["${projectDir}/jniLibs-un1box-host"] : ["${projectDir}/jniLibs"]
+    }
+    if (embedUn1box || embedBada) {
+        def stageHle = tasks.register('stageHleForUn1box', Sync) {
+            from("${projectDir}/jniLibs")
+            exclude '**/libc++_shared.so'
+            if (embedUn1box) exclude '**/libqemu-arm.so', '**/libpocket_qemu.so'
+            into("${projectDir}/jniLibs-un1box-host")
+        }
+        tasks.named('preBuild').configure { dependsOn(stageHle) }
+    }
+    packagingOptions { jniLibs { useLegacyPackaging true; keepDebugSymbols += ['**/*.so'] } }
+    if (embedUn1box && embedBada) packaging.jniLibs.pickFirsts += ['**/libc++_shared.so']
+    lint { abortOnError false }
+}
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation project(':embedded-armflash')
+    implementation project(':embedded-pockethle')
+    implementation project(':embedded-armbat')
+    if (embedBada) implementation project(':embedded-bada')
+    if (embedBrew) implementation project(':embedded-brew')
+    if (embedUn1box) implementation project(':embedded-un1box')
+    implementation 'com.android.tools.build:apksig:8.10.1'
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+}
+
+kotlin { compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11 } }

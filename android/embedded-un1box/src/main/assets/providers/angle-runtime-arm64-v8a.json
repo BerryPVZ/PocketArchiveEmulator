@@ -1,0 +1,59 @@
+{
+  "abi": "arm64-v8a",
+  "closure_manifest_sha256": "e0bb836b87e5d99180dc53ef16584c98464595fcfd1bbca730cb86d95f2a9874",
+  "libraries": {
+    "libEGL_lighttouch_angle.so": {
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        65536
+      ],
+      "needed": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "sha256": "350468ce5c234e0b9f68cd3dff7a198774173a8719ae809588a56377213915fb",
+      "soname": "libEGL_lighttouch_angle.so"
+    },
+    "libGLESv1_CM_lighttouch_angle.so": {
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        65536,
+        65536
+      ],
+      "needed": [
+        "libGLESv2_lighttouch_angle.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "sha256": "7dbb7c029c68c574fe50241acb952e3bef58745c16e98eaf4a15a773eefe7f69",
+      "soname": "libGLESv1_CM_lighttouch_angle.so"
+    },
+    "libGLESv2_lighttouch_angle.so": {
+      "load_alignments": [
+        16384,
+        16384,
+        16384,
+        65536
+      ],
+      "needed": [
+        "libdl.so",
+        "libm.so",
+        "libandroid.so",
+        "liblog.so",
+        "libc.so"
+      ],
+      "sha256": "921b5189f9aab620cf74fefd2afa7622fd2517cdabd1e84e277eedcd1acb8ded",
+      "soname": "libGLESv2_lighttouch_angle.so"
+    }
+  },
+  "license_compatibility": "BSD-3-Clause",
+  "notice_group": "angle-arm64-v8a",
+  "notice_manifest_sha256": "fd347012371a6c9c886c468f9b451b204d3022706701c0413a5802e8883ee626",
+  "schema": 1,
+  "source_reference": "https://chromium.googlesource.com/angle/angle",
+  "source_revision": "4a5ccd7b61e6ea3bf8bb1c486ac5f92ee7bf4f67"
+}

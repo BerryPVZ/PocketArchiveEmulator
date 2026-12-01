@@ -1,0 +1,17 @@
+{
+  "sha256": "d3cf5bd4d48976453de1da4296a0f01f0e66f36df7a13ecc043f87c946f75c00",
+  "bytes": 66211392,
+  "needed": [
+    "libc++_shared.so",
+    "libSDL2.so",
+    "libm.so",
+    "libOpenSLES.so",
+    "libdl.so",
+    "liblog.so",
+    "libc.so"
+  ],
+  "missing_sdl_symbols": [],
+  "architecture": "AArch64",
+  "exports_SDL_main": true,
+  "cpp_symbol_closure": "passed"
+}

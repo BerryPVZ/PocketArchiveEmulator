@@ -1,0 +1,66 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 30c41f5..f19589d 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -173,5 +173,9 @@ lto = "fat"
+ # index out of bounds (len 64, index 64) on unusual but valid streams and
+ # panic, taking down the whole emulator. The vendored copy under
+ # vendor/symphonia-codec-aac turns that into a recoverable decode error.
++[profile.release.package.touchHLE]
++opt-level = 2
++codegen-units = 256
++
+ [patch.crates-io]
+ symphonia-codec-aac = { path = "vendor/symphonia-codec-aac" }
+diff --git a/src/lib.rs b/src/lib.rs
+index ad75f90..a2defd4 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -24,6 +24,9 @@
+ // so this warning is unhelpful.
+ #![allow(rustdoc::private_intra_doc_links)]
+ 
++#[cfg(target_os = "android")]
++mod android_launch;
++
+ #[macro_use]
+ mod log;
+ mod env_flags;
+@@ -224,8 +227,8 @@ fn take_host_exit_request() -> bool {
+ #[cfg(target_os = "android")]
+ #[no_mangle]
+ pub extern "C" fn SDL_main(
+-    _argc: std::ffi::c_int,
+-    _argv: *const *const std::ffi::c_char,
++    argc: std::ffi::c_int,
++    argv: *const *const std::ffi::c_char,
+ ) -> std::ffi::c_int {
+     // Rust's default panic handler prints to stderr, but on Android that just
+     // gets discarded, so we set a custom hook to make debugging easier.
+@@ -243,8 +246,11 @@ pub extern "C" fn SDL_main(
+             echo_no_panic!("Panic: {}", payload);
+         }
+     }));
+-    // Empty args: brings up app picker.
+-    match main([String::new()].into_iter()) {
++    let args = match unsafe { android_launch::arguments(argc, argv) } {
++        Ok(args) => args,
++        Err(error) => { echo!("Invalid Android launch arguments: {error}"); return 1; }
++    };
++    match main(args.into_iter()) {
+         Ok(termination) => {
+             let code = termination.map_or(0, |result| result.exit_code());
+             echo!("HyperHLE finished with status {code}");
+diff --git a/src/paths.rs b/src/paths.rs
+index c6f7120..cecc7a3 100644
+--- a/src/paths.rs
++++ b/src/paths.rs
+@@ -78,7 +78,7 @@ impl ResourceFile {
+             // On Android, these resources are included as "assets" within the
+             // APK. We access them via SDL2's wrapper of Android's assets API.
+             #[cfg(target_os = "android")]
+-            file: sdl2::rwops::RWops::from_file(path, "r")?,
++            file: sdl2::rwops::RWops::from_file(&format!("cosma/engines/reborn/{path}"), "r")?,
+ 
+             // On other OSes, resources are accessed as ordinary files.
+             #[cfg(not(target_os = "android"))]

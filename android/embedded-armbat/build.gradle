@@ -1,0 +1,41 @@
+apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+android {
+ namespace 'dev.armbat'
+ compileSdk 37
+ defaultConfig {
+  minSdk 31
+  buildConfigField 'String','VERSION_NAME','"0.1.5"'
+  buildConfigField 'int','VERSION_CODE','6'
+  buildConfigField 'String','CHANNEL','"embedded"'
+  buildConfigField 'String','BUILD_ID','"cd8aa37"'
+  buildConfigField 'String','APPLICATION_ID','"org.cosma.emulator.v2"'
+ }
+ buildFeatures { compose true; buildConfig true }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+kotlin { compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 } }
+def compileHidden = tasks.register('compileHiddenPlatformStubs', JavaCompile) {
+ source = fileTree('stubs') { include '**/*.java' }
+ classpath = files(android.bootClasspath)
+ destinationDirectory = layout.buildDirectory.dir('hidden-platform-stubs/classes')
+ options.compilerArgs.add('-nowarn')
+}
+def hiddenJar = tasks.register('hiddenPlatformStubs', Jar) {
+ dependsOn compileHidden
+ from compileHidden.map { it.destinationDirectory }
+ archiveFileName = 'hidden-platform-stubs.jar'
+ destinationDirectory = layout.buildDirectory.dir('hidden-platform-stubs')
+}
+dependencies {
+ compileOnly files(hiddenJar)
+ implementation platform('androidx.compose:compose-bom:2026.06.01')
+ implementation 'androidx.activity:activity-compose:1.13.0'
+ implementation 'androidx.compose.foundation:foundation'
+ implementation 'androidx.compose.material3:material3'
+ implementation 'androidx.compose.ui:ui'
+ implementation 'androidx.core:core-ktx:1.19.0'
+ implementation 'com.android.tools.smali:smali-dexlib2:3.0.3'
+ implementation 'com.google.guava:guava:32.0.1-android'
+}

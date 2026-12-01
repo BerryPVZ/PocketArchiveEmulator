@@ -1,0 +1,183 @@
+package dev.armbat
+
+import android.app.Activity
+import android.view.KeyEvent
+import android.view.MotionEvent
+import android.view.Surface
+
+/**
+ * The container's native world: the JIT, the guest heap and the archive's ARMv7
+ * libraries.
+ *
+ * The Java part of a guest keeps running on the framework, but everything the
+ * archive compiled for armeabi-v7a runs here. Both sides meet at the JNI bridge,
+ * which is why the entry points live in one object.
+ */
+internal object GuestNatives {
+    init {
+        System.loadLibrary("armbat_jni")
+    }
+
+    /**
+     * Maps every ARMv7 library of the archive and returns the loader's report.
+     * Called before the guest's classes are instantiated: their static
+     * initializers expect the libraries to be there. The target SDK the archive
+     * was built for goes with it: bionic's linker keeps its legacy behaviour
+     * (text relocations, DT_NEEDED repair) for applications targeting API 22 or
+     * older, and nothing else tells it which application it is loading for.
+     *
+     * dataRoot and obbRoot are the guest's folders on the shared storage, the
+     * stand-ins for /data/data/<package> and /sdcard/Android/obb/<package>;
+     * packageName is the name the archive was built with, and sharedRoot is the
+     * folder the guest's own /sdcard names.
+     */
+    external fun loadArchive(
+        apkPath: String,
+        cacheDir: String,
+        targetSdk: Int,
+        dataRoot: String,
+        obbRoot: String,
+        packageName: String,
+        sharedRoot: String,
+    ): String
+
+    /**
+     * Binds the archive's Java_* entry points in its ARMv7 libraries to the
+     * classes of its Java part. The class loader that defines those classes is
+     * the only one that can resolve their names, so it is passed along.
+     */
+    external fun registerNatives(loader: ClassLoader): String
+
+    /**
+     * Answers, instead of running, the native methods of the libraries whose
+     * image path, or whose method name, contains one of the given names: one
+     * substring per line.
+     *
+     * For an archive that carries a protection SDK which ends the process from
+     * its own code when it does not like the device it runs on. The SDK's Java
+     * half cannot tell a check that ran and found nothing from one that never
+     * ran, so answering its native methods with zero leaves the archive working
+     * and the SDK's engine out of the process. Explicit and per archive: with an
+     * empty string nothing changes.
+     */
+    external fun silence(libraries: String): String
+
+    /**
+     * Runs the archive's JNI_OnLoad for the library its Java side is loading
+     * through System.loadLibrary, the point where the platform calls it: the
+     * entry reads Java state the caller has set up by then (Unity's proxy asks
+     * UnityPlayer.currentActivity for the archive's path).
+     *
+     * Answers the version the archive returned, or -1 when the library has no
+     * pending entry. Throws [UnsatisfiedLinkError] when the entry refuses, the
+     * way a failed load fails on the platform.
+     */
+    external fun libraryLoaded(name: String): Int
+
+    /**
+     * System.load for the archive's own code.
+     *
+     * A protector unpacks its stub into the application's data directory and
+     * loads it by absolute path. The platform's System.load would hand an ARMv7
+     * image to this process's AArch64 linker and fail; the file goes to the
+     * guest's linker instead, its JNI_OnLoad runs and its Java_* entry points
+     * are bound to the classes of the loader in use.
+     *
+     * [GuestDex] redirects the guest's System.load calls here.
+     */
+    @JvmStatic
+    fun load(path: String) {
+        when (val answer = loadFromPath(path)) {
+            // Taken by the guest's linker.
+            null -> Unit
+            // Not an ARMv7 image: the platform names that problem precisely.
+            "" -> System.load(path)
+            else -> throw UnsatisfiedLinkError(answer)
+        }
+    }
+
+    /**
+     * Maps a library the archive wrote after it started. Null when the guest's
+     * linker took it; an empty string when the file is not an ARMv7 image and
+     * the platform's System.load should answer instead; otherwise the reason
+     * the guest's linker refused it.
+     */
+    private external fun loadFromPath(path: String): String?
+
+    /**
+     * Starts the archive's native activity. Mirrors what android.app.NativeActivity
+     * does once it has loaded the library: the archive's ANativeActivity_onCreate
+     * runs with the container's activity as its Java side.
+     */
+    external fun create(surface: Surface?)
+
+    /** The surface exists: the archive's ANativeActivity gets its window. */
+    external fun windowCreated(surface: Surface?)
+
+    /** The surface is gone; the archive gets onNativeWindowDestroyed. */
+    external fun windowDestroyed()
+
+    /**
+     * The surface changed size: the archive gets onNativeWindowResized and then
+     * onNativeWindowRedrawNeeded, the pair the platform sends for a surface of
+     * a new shape.
+     */
+    external fun windowResized()
+
+    /**
+     * The window is active: the archive gets onInputQueueCreated, the way the
+     * platform hands a native activity the queue it reads its touches from.
+     * The window carries the queue with it; this is for an archive whose window
+     * never reaches the container because it installs its own surface.
+     */
+    external fun inputQueue()
+
+    /**
+     * One touch in the archive's own window pixels. A native activity reads
+     * input through AInputQueue, not through the view it drew on, so the event
+     * is queued there for the archive's own loop to pick up.
+     *
+     * Answers true when the archive is reading that queue: from then on the
+     * touch belongs to it, exactly as on a device, and the Java view tree must
+     * not also receive it.
+     */
+    external fun touch(event: MotionEvent): Boolean
+
+    /**
+     * One key in the archive's own window. A native activity reads its keys
+     * through AInputQueue, never through the Java activity: the platform's
+     * NativeActivity takes its window's input queue, so the view tree and the
+     * activity's own dispatchKeyEvent never see a key that the archive's
+     * native loop is waiting for.
+     *
+     * Answers true when the archive is reading that queue, exactly as [touch]
+     * does. An archive without a native input loop is an ordinary Java window,
+     * and the caller dispatches the key to the activity itself.
+     */
+    external fun key(event: KeyEvent): Boolean
+
+    /**
+     * The archive's own activity object, handed over before onCreate so the
+     * native side reaches it through ANativeActivity.clazz, the way the
+     * platform does it.
+     */
+    external fun activity(activity: Any)
+
+    /** Forwards one android.app.Activity lifecycle step to the archive. */
+    external fun lifecycle(event: Int)
+
+    /**
+     * Sets the guest Activity's mUiThread, which Activity.attach() normally does.
+     * The platform denies this application's classes the reflection that field
+     * needs, so native code writes it from a thread without Java frames there.
+     */
+    external fun setActivityUiThread(activity: Activity, thread: Thread): Boolean
+
+    /**
+     * Sets the guest Activity's mParent to the container's activity, the same
+     * way and for the same reason as [setActivityUiThread]. The platform hands
+     * a child's finish() and startActivityForResult() to its parent, which is
+     * how the container keeps both inside the guest.
+     */
+    external fun setActivityParent(activity: Activity, parent: Activity): Boolean
+}

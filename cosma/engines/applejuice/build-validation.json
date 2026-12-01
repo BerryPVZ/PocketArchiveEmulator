@@ -1,0 +1,30 @@
+{
+  "base_commit": "0dc152b1851e5c1990cbbf14737a5bac015f11ee",
+  "source_commit": "1901d0dbfced59424326def8eeec3a830f2c4aa6",
+  "bundle_branch": "applejuicehle",
+  "bundle_sha256": "b062f67d10eb707be8fddec802ff7592b6c25bc159ccac75a92bdde35c552e50",
+  "patch_sha256": "f4c7356a223abb40244b326c0621392b28a3a6554487927812d7d24dfc8ce21e",
+  "patch_already_in_bundle": true,
+  "unit_tests": {
+    "passed": 907,
+    "failed": 0,
+    "ignored": 0,
+    "command": "cargo test --lib --locked --no-default-features --features touchHLE_openal_soft_wrapper/static,touchHLE_libxml2_wrapper/static -- --test-threads=1"
+  },
+  "TestApp": "not run: LLVM 12 and common-3.0 iPhone SDK unavailable",
+  "device_gameplay": "not run: no connected Android device",
+  "native_build_configuration": {
+    "rust": "1.97.1",
+    "ndk": "r25c",
+    "target": "aarch64-linux-android",
+    "platform": 23,
+    "profile": "release",
+    "lto": false,
+    "codegen_units": 16,
+    "jobs": 1
+  },
+  "default_profile_sha256": "b9582bc3a697f6a05b3aecd24bbec18a80dc58c5809e425037d0dc4e089b472c",
+  "native_build": "passed",
+  "native_sha256": "5f3acdc9531be98522ca9353b601c1c2fc944969e7e3757d4bfa1eadb35dbaf5",
+  "native_bytes": 67178296
+}
